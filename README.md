@@ -4,12 +4,6 @@ A public map of City of Burton businesses, government facilities, and services.
 Browse a clustered map, filter by category, and search - all client-side.
 Live at <https://explore.burtonmi.gov>.
 
-<!-- STATUS:BEGIN -->
-## Status -- as of 2026-12-06
-
-Live at <https://explore.burtonmi.gov>. Open work is tracked in the repository issues.
-<!-- STATUS:END -->
-
 ## Stack
 
 100% static single-page app - no backend.
