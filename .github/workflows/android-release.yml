@@ -111,12 +111,16 @@ jobs:
 
       - name: Build release AAB
         env:
-          ANDROID_VERSION_CODE: ${{ github.run_number }}
+          # The repo was recreated in Dec 2026 and run_number restarted at 1.
+          # Play already holds versionCode 36 from the old repo, so offset by 100.
+          RUN_NUMBER: ${{ github.run_number }}
           ANDROID_VERSION_NAME: ${{ inputs.versionName }}
           ANDROID_KEYSTORE_PASSWORD: ${{ secrets.ANDROID_KEYSTORE_PASSWORD }}
           ANDROID_KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
           ANDROID_KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: |
+          export ANDROID_VERSION_CODE=$((RUN_NUMBER + 100))
+          echo "versionCode: $ANDROID_VERSION_CODE"
           cd android
           chmod +x gradlew
           ./gradlew bundleRelease --no-daemon --stacktrace
