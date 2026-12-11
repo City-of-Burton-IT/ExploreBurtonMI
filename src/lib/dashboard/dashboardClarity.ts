@@ -109,11 +109,16 @@ function validateContext(value: unknown, context: string, path: string): Dashboa
   }
   const asOf = stringValue(item.asOf, context, `${path}.asOf`);
   const sourceLinks = validateSourceLinks(item.sourceLinks, context, `${path}.sourceLinks`);
+  const reviewNote =
+    item.reviewNote === undefined
+      ? undefined
+      : stringValue(item.reviewNote, context, `${path}.reviewNote`);
   return {
     scope,
     status: status as DashboardStatus,
     asOf,
     ...(sourceLinks.length ? { sourceLinks } : {}),
+    ...(reviewNote ? { reviewNote } : {}),
   };
 }
 

@@ -435,6 +435,9 @@ export function validateInfoPanel(value: unknown, id: string): InfoPanel {
     fail(context, 'context.status', `expected one of ${DASHBOARD_STATUSES.join(', ')}`);
   }
   stringValue(dashboardContext.asOf, context, 'context.asOf');
+  if (dashboardContext.reviewNote !== undefined) {
+    stringValue(dashboardContext.reviewNote, context, 'context.reviewNote');
+  }
   stringValue(raw.headline, context, 'headline');
   stringValue(raw.responsibility, context, 'responsibility');
 

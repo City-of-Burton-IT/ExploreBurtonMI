@@ -418,6 +418,8 @@ export interface DashboardContext {
   status: DashboardStatus;
   asOf: string;
   sourceLinks?: InfoLink[];
+  /** visible notice that figures are pending data-owner review (shown in the header) */
+  reviewNote?: string;
 }
 
 export type DashboardAction =
