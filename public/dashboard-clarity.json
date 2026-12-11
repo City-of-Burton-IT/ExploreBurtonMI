@@ -345,7 +345,8 @@
           "text": "Burton Zoning Division",
           "href": "https://www.burtonmi.gov/departments/department_of_public_works/zoning_division.php"
         }
-      ]
+      ],
+      "reviewNote": "This map is from 2017 and may not reflect current adopted zoning. Confirm any parcel with the Zoning Division."
     },
     "headline": "Residential districts cover about 76% of the land represented in the 2017 zoning layer.",
     "summary": {
@@ -1042,7 +1043,8 @@
           "text": "Burton water testing",
           "href": "https://www.burtonmi.gov/departments/department_of_public_works/water_testing.php"
         }
-      ]
+      ],
+      "reviewNote": "The City is reviewing these EPA compliance records with the Department of Public Works. One treatment-technique record may not yet show a return to compliance, so the \"resolved\" figures here may change."
     },
     "headline": "EPA records show no unresolved health violations in the snapshot, with one resolved health-based violation on record since 2001.",
     "summary": {
@@ -2169,7 +2171,8 @@
           "text": "U.S. Census ACS data",
           "href": "https://data.census.gov/"
         }
-      ]
+      ],
+      "reviewNote": "Sale figures are pending confirmation by the City Assessor and may be revised."
     },
     "headline": "The median single-property home sale was about $155,000 over the recorded two-year period.",
     "summary": {

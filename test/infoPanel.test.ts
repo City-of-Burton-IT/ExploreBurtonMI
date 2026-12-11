@@ -282,6 +282,16 @@ describe('dashboard clarity contract', () => {
     });
   });
 
+  it('keeps launch review notes on the panels still awaiting data-owner sign-off', () => {
+    const raw = JSON.parse(readFileSync('public/dashboard-clarity.json', 'utf-8'));
+    const clarity = validateDashboardClarityMap(raw, dashboardIds);
+
+    for (const id of ['water', 'zoning', 'homesales']) {
+      expect(clarity[id].context.reviewNote).toMatch(/\S/);
+    }
+    expect(clarity.demographics.context.reviewNote).toBeUndefined();
+  });
+
   it('enriches a raw panel with stable ids before applying display overrides', () => {
     const clarity = {
       ...completeClarity,

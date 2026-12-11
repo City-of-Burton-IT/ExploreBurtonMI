@@ -78,6 +78,9 @@
     {#if subtitle}
       <p class="subtitle">{subtitle}</p>
     {/if}
+    {#if context?.reviewNote}
+      <p class="review-note" role="note"><strong>Under review:</strong> {context.reviewNote}</p>
+    {/if}
     {#if context}
       <section class="context" aria-label="Dashboard data context">
         <h3>About this data</h3>
@@ -185,6 +188,18 @@
     letter-spacing: 0.05em;
     text-transform: uppercase;
     color: var(--pub-muted, #6b7280);
+  }
+  .review-note {
+    max-width: 48rem;
+    margin: 0.65rem 0 0;
+    padding: 0.55rem 0.75rem;
+    border: 1px solid var(--pub-border);
+    border-left: 4px solid var(--pub-warn);
+    border-radius: var(--pub-radius-sm, 8px);
+    background: var(--pub-surface-2);
+    color: var(--pub-ink);
+    font-size: 0.9rem;
+    line-height: 1.4;
   }
   .context {
     max-width: 48rem;
