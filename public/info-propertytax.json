@@ -1,0 +1,508 @@
+{
+  "title": "Property Taxes",
+  "subtitle": "Where your property tax bill actually goes",
+  "summary": {
+    "heading": "What this means for you",
+    "body": [
+      "Burton's City rate on the 2026 tax roll is 13.2394 mills, read directly from the City's billing records: general operations 4.0000, Police 8.2672, and Fire 0.9722 mills.",
+      "At $50,000 of taxable value, the City portion is about $662 a year. The latest complete published bill rates are from 2025 and range from about $2,093 to $2,674 at that taxable value, depending on school district.",
+      "The median City tax on an owner-occupied home was $654 on the 2026 roll, across 8,994 homes with a full principal residence exemption.",
+      "County, schools, the State, ISD, college, transit, airport, and other authorities receive their own portions; those amounts do not become City revenue."
+    ]
+  },
+  "estimator": {
+    "cityRatePeriod": "2026 tax roll, certified levy",
+    "fullBillRatePeriod": "2025 published rates",
+    "cityMills": 13.2394,
+    "cityLevies": [
+      {
+        "id": "general-operating",
+        "service": "General city operations",
+        "authorization": "City Charter",
+        "description": "2026 tax roll line UNIT OP as billed.",
+        "mills": 4.0,
+        "voterApproved": false
+      },
+      {
+        "id": "police",
+        "service": "Police services",
+        "authorization": "Voter approved",
+        "description": "2026 tax roll lines POLICE OP, POLICE as billed.",
+        "mills": 8.2672,
+        "voterApproved": true
+      },
+      {
+        "id": "fire",
+        "service": "Fire services",
+        "authorization": "Voter approved",
+        "description": "2026 tax roll line FIRE as billed.",
+        "mills": 0.9722,
+        "voterApproved": true
+      }
+    ],
+    "districts": [
+      {
+        "name": "Atherton",
+        "homestead": 41.86,
+        "nonHomestead": 59.72
+      },
+      {
+        "name": "Carman-Ainsworth",
+        "homestead": 43.12,
+        "nonHomestead": 61.12
+      },
+      {
+        "name": "Kearsley",
+        "homestead": 44.23,
+        "nonHomestead": 62.23
+      },
+      {
+        "name": "Bentley",
+        "homestead": 44.36,
+        "nonHomestead": 61.84
+      },
+      {
+        "name": "Davison",
+        "homestead": 44.37,
+        "nonHomestead": 62.14
+      },
+      {
+        "name": "Grand Blanc",
+        "homestead": 45.78,
+        "nonHomestead": 63.78
+      },
+      {
+        "name": "Bendle",
+        "homestead": 53.47,
+        "nonHomestead": 71.47
+      }
+    ]
+  },
+  "stats": [
+    {
+      "label": "City of Burton's rate",
+      "value": "13.24 mills",
+      "hint": "2026 tax roll as billed, City Treasurer (BS&A)"
+    },
+    {
+      "label": "Rate status",
+      "value": "Certified",
+      "hint": "2026 levy as billed on the tax roll"
+    },
+    {
+      "label": "City tax on a $50k-taxable home",
+      "value": "$662/yr",
+      "hint": "13.2394 mills on $50,000 taxable; about a $100,000 market-value home"
+    },
+    {
+      "label": "School districts in Burton",
+      "value": "7",
+      "hint": "2025 complete-bill rates vary by district"
+    },
+    {
+      "label": "Summer 2026 taxes collected",
+      "value": "90.7%",
+      "hint": "of $35.4M billed, as of 2026-12-10 (due 2026-09-30); calculated as billed less outstanding balances; 1,842 parcels (13.2%) still owe; 9% of payment-receipt dollars paid online"
+    },
+    {
+      "label": "Summer levy paid by the due date",
+      "value": "89% to 90%",
+      "hint": "range across the 2021 to 2025 summers; 2026 came in at 88.9% by September 30 and 90.8% so far, from net posted receipts"
+    },
+    {
+      "label": "Median City tax, homestead home",
+      "value": "$654/yr",
+      "hint": "8,994 owner-occupied homes with a full principal residence exemption, 2026 roll"
+    }
+  ],
+  "charts": [
+    {
+      "type": "bars",
+      "title": "Where a typical 2025 homestead tax bill went (mills)",
+      "unit": "",
+      "series": [
+        {
+          "label": "Genesee County",
+          "value": 17.46,
+          "color": "#c0392b"
+        },
+        {
+          "label": "City of Burton",
+          "value": 13.44,
+          "color": "#2c57a0"
+        },
+        {
+          "label": "Schools & State Education",
+          "value": 7.19,
+          "color": "#e08a00"
+        },
+        {
+          "label": "Genesee ISD",
+          "value": 3.68,
+          "color": "#7e57c2"
+        },
+        {
+          "label": "Mott Community College",
+          "value": 2.54,
+          "color": "#00897b"
+        },
+        {
+          "label": "Public transit (MTA)",
+          "value": 1.21,
+          "color": "#5c6bc0"
+        },
+        {
+          "label": "Bishop Airport",
+          "value": 0.47,
+          "color": "#8d6e63"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Total homestead tax rate by school district (mills)",
+      "unit": "",
+      "series": [
+        {
+          "label": "Atherton",
+          "value": 41.86
+        },
+        {
+          "label": "Carman-Ainsworth",
+          "value": 43.12
+        },
+        {
+          "label": "Kearsley",
+          "value": 44.23
+        },
+        {
+          "label": "Bentley",
+          "value": 44.36
+        },
+        {
+          "label": "Davison",
+          "value": 44.37
+        },
+        {
+          "label": "Grand Blanc",
+          "value": 45.78
+        },
+        {
+          "label": "Bendle",
+          "value": 53.47
+        }
+      ]
+    },
+    {
+      "type": "trend",
+      "title": "Reported City millage, FY2017-FY2026",
+      "unit": "",
+      "points": [
+        {
+          "x": "2017",
+          "y": 14.2
+        },
+        {
+          "x": "2018",
+          "y": 13.49
+        },
+        {
+          "x": "2019",
+          "y": 13.49
+        },
+        {
+          "x": "2020",
+          "y": 13.48
+        },
+        {
+          "x": "2021",
+          "y": 13.48
+        },
+        {
+          "x": "2022",
+          "y": 13.44
+        },
+        {
+          "x": "2023",
+          "y": 13.44
+        },
+        {
+          "x": "2024",
+          "y": 13.44
+        },
+        {
+          "x": "2025",
+          "y": 13.44
+        },
+        {
+          "x": "2026",
+          "y": 13.44
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "2026 property tax levy by taxing unit ($M)",
+      "unit": "$M",
+      "series": [
+        {
+          "label": "City of Burton",
+          "value": 11.6
+        },
+        {
+          "label": "Genesee County",
+          "value": 10.76
+        },
+        {
+          "label": "Local school district operating",
+          "value": 5.97
+        },
+        {
+          "label": "Local school district debt",
+          "value": 5.1
+        },
+        {
+          "label": "Local school district sinking fund",
+          "value": 0.74
+        },
+        {
+          "label": "State Education Tax",
+          "value": 5.18
+        },
+        {
+          "label": "Genesee ISD",
+          "value": 3.17
+        },
+        {
+          "label": "Mott Community College",
+          "value": 2.19
+        },
+        {
+          "label": "Other authorities",
+          "value": 0.83
+        }
+      ]
+    },
+    {
+      "type": "trend",
+      "title": "How the summer 2026 levy came in (cumulative % of billed, by week)",
+      "unit": "%",
+      "points": [
+        {
+          "x": "07-01",
+          "y": 0.3
+        },
+        {
+          "x": "07-05",
+          "y": 2.8
+        },
+        {
+          "x": "07-12",
+          "y": 5.5
+        },
+        {
+          "x": "07-19",
+          "y": 8.5
+        },
+        {
+          "x": "07-26",
+          "y": 10.0
+        },
+        {
+          "x": "08-02",
+          "y": 11.2
+        },
+        {
+          "x": "08-09",
+          "y": 13.3
+        },
+        {
+          "x": "08-16",
+          "y": 16.3
+        },
+        {
+          "x": "08-24",
+          "y": 21.7
+        },
+        {
+          "x": "08-30",
+          "y": 25.3
+        },
+        {
+          "x": "09-06",
+          "y": 30.3
+        },
+        {
+          "x": "09-13",
+          "y": 36.2
+        },
+        {
+          "x": "09-20",
+          "y": 51.4
+        },
+        {
+          "x": "09-27",
+          "y": 89.4
+        },
+        {
+          "x": "10-04",
+          "y": 89.8
+        },
+        {
+          "x": "10-11",
+          "y": 90.0
+        },
+        {
+          "x": "10-18",
+          "y": 90.3
+        },
+        {
+          "x": "10-25",
+          "y": 90.4
+        },
+        {
+          "x": "11-02",
+          "y": 90.7
+        },
+        {
+          "x": "11-09",
+          "y": 90.7
+        },
+        {
+          "x": "11-15",
+          "y": 90.8
+        },
+        {
+          "x": "11-23",
+          "y": 90.9
+        },
+        {
+          "x": "11-30",
+          "y": 91.0
+        },
+        {
+          "x": "12-06",
+          "y": 91.1
+        }
+      ],
+      "markers": [
+        {
+          "x": "09-30",
+          "label": "Due date"
+        }
+      ]
+    },
+    {
+      "type": "trend",
+      "title": "How collections compare, 2021 to 2026",
+      "unit": "%",
+      "lines": [
+        {
+          "label": "Summer, paid by the due date",
+          "points": [
+            {
+              "x": "2021",
+              "y": 88.8
+            },
+            {
+              "x": "2022",
+              "y": 88.9
+            },
+            {
+              "x": "2023",
+              "y": 90.2
+            },
+            {
+              "x": "2024",
+              "y": 90.3
+            },
+            {
+              "x": "2025",
+              "y": 89.2
+            },
+            {
+              "x": "2026",
+              "y": 88.9
+            }
+          ]
+        },
+        {
+          "label": "Summer, paid within 90 days",
+          "points": [
+            {
+              "x": "2021",
+              "y": 91.5
+            },
+            {
+              "x": "2022",
+              "y": 91.8
+            },
+            {
+              "x": "2023",
+              "y": 92.8
+            },
+            {
+              "x": "2024",
+              "y": 92.5
+            },
+            {
+              "x": "2025",
+              "y": 91.4
+            }
+          ]
+        },
+        {
+          "label": "Winter, paid by the due date",
+          "points": [
+            {
+              "x": "2021",
+              "y": 86.7
+            },
+            {
+              "x": "2022",
+              "y": 89.1
+            },
+            {
+              "x": "2023",
+              "y": 90.5
+            },
+            {
+              "x": "2024",
+              "y": 90.5
+            },
+            {
+              "x": "2025",
+              "y": 86.8
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": "City of Burton tax roll 2026 (BS&A Tax module, aggregates extracted 2026-12-10) for the City rate, levy by taxing unit and homestead median; City of Burton audited financial statements for the FY2017-FY2026 reported millage; Michigan Department of Treasury, 2025 Total Property Tax Rates in Michigan, for complete-bill district rates.",
+  "links": [
+    {
+      "text": "City of Burton 2026-27 Approved Budget",
+      "href": "https://www.burtonmi.gov/government/controller_s_office/budgets.php"
+    },
+    {
+      "text": "Genesee County L-4029 information",
+      "href": "https://www.geneseecountymi.gov/departments/equalization/l-4029_information.php"
+    },
+    {
+      "text": "Michigan property-tax estimator",
+      "href": "https://www.michigan.gov/taxes/property/estimator"
+    },
+    {
+      "text": "City Finances dashboard",
+      "href": "#finances"
+    }
+  ],
+  "notes": [
+    "One mill is $1 per $1,000 of taxable value. Taxable value is shown on the assessment notice and is not the same as market value.",
+    "The City rate and levy chart come from the 2026 tax roll as billed (summer and winter levies, extracted 2026-12-10). The complete-bill district estimate and the 2025 authority chart use 2025 published rates and are dated separately.",
+    "The summer collection percentage is billed taxes less outstanding balances. The weekly curve uses payment receipts only; historical comparisons use net posted receipts across all transaction types. These measures can differ. Only totals are published, never individual parcels.",
+    "Estimate only. Actual bills can differ because of exact parcel values, exemptions, special assessments, administrative fees, and a possible Downtown Development Authority levy for affected parcels. Not a tax statement.",
+    "Collection history compares each roll year's summer and winter levy with the payments received by the due date, within 90 days of it, and to date. Payments are net of reversals and refunds, so a year's share can move slightly as bills are adjusted."
+  ]
+}

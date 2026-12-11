@@ -1,0 +1,524 @@
+{
+  "title": "Community Health",
+  "subtitle": "Estimated adult health in Burton: CDC PLACES, 2025 release",
+  "stats": [
+    {
+      "label": "Without health insurance (18-64)",
+      "value": "8.1%",
+      "hint": "adults 18-64"
+    },
+    {
+      "label": "Routine checkup, past year",
+      "value": "79.0%",
+      "hint": "adults"
+    },
+    {
+      "label": "High blood pressure",
+      "value": "37.9%",
+      "hint": "adults"
+    },
+    {
+      "label": "Diabetes",
+      "value": "12.8%",
+      "hint": "adults"
+    },
+    {
+      "label": "Currently smoke",
+      "value": "19.3%",
+      "hint": "adults"
+    },
+    {
+      "label": "Obesity",
+      "value": "40.8%",
+      "hint": "adults"
+    }
+  ],
+  "charts": [
+    {
+      "type": "trend",
+      "title": "Uninsured rate, working-age adults (19-64): Burton vs Michigan, by year",
+      "unit": "%",
+      "lines": [
+        {
+          "label": "Burton",
+          "points": [
+            {
+              "x": "2013",
+              "y": 15.0
+            },
+            {
+              "x": "2018",
+              "y": 9.1
+            },
+            {
+              "x": "2023",
+              "y": 10.0
+            }
+          ]
+        },
+        {
+          "label": "Michigan",
+          "points": [
+            {
+              "x": "2013",
+              "y": 16.9
+            },
+            {
+              "x": "2018",
+              "y": 8.7
+            },
+            {
+              "x": "2023",
+              "y": 7.2
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Chronic conditions (estimated adult prevalence)",
+      "unit": "%",
+      "series": [
+        {
+          "label": "Obesity",
+          "value": 40.8
+        },
+        {
+          "label": "High blood pressure",
+          "value": 37.9
+        },
+        {
+          "label": "High cholesterol",
+          "value": 37.2
+        },
+        {
+          "label": "Arthritis",
+          "value": 32.2
+        },
+        {
+          "label": "Depression",
+          "value": 28.9
+        },
+        {
+          "label": "Diabetes",
+          "value": 12.8
+        },
+        {
+          "label": "Current asthma",
+          "value": 12.5
+        },
+        {
+          "label": "COPD",
+          "value": 10.3
+        },
+        {
+          "label": "Heart disease",
+          "value": 7.8
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Prevention & screening (share of adults)",
+      "unit": "%",
+      "series": [
+        {
+          "label": "Cholesterol screening",
+          "value": 85.5
+        },
+        {
+          "label": "Routine checkup, past year",
+          "value": 79.0
+        },
+        {
+          "label": "Mammogram (women 50-74)",
+          "value": 76.4
+        },
+        {
+          "label": "Colon cancer screening",
+          "value": 67.7
+        },
+        {
+          "label": "Dental visit, past year",
+          "value": 63.6
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Lifestyle & risk factors",
+      "unit": "%",
+      "series": [
+        {
+          "label": "Short sleep (under 7 hrs)",
+          "value": 39.5
+        },
+        {
+          "label": "No leisure-time exercise",
+          "value": 29.0
+        },
+        {
+          "label": "Currently smoke",
+          "value": 19.3
+        },
+        {
+          "label": "Binge drinking",
+          "value": 15.5
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Health-related social needs",
+      "unit": "%",
+      "series": [
+        {
+          "label": "Social isolation",
+          "value": 36.5
+        },
+        {
+          "label": "Food insecurity",
+          "value": 20.4
+        },
+        {
+          "label": "Housing insecurity",
+          "value": 14.7
+        },
+        {
+          "label": "Utility shut-off risk",
+          "value": 11.2
+        },
+        {
+          "label": "Lack of transportation",
+          "value": 10.7
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "How Burton compares to Genesee County",
+      "rows": [
+        {
+          "label": "Without health insurance (18-64)",
+          "unit": "%",
+          "values": [
+            {
+              "name": "Burton",
+              "value": 8.1
+            },
+            {
+              "name": "Genesee County",
+              "value": 7.3
+            }
+          ],
+          "cities": [
+            {
+              "name": "Flint",
+              "value": 11.7
+            },
+            {
+              "name": "Mount Morris",
+              "value": 10.2
+            },
+            {
+              "name": "Montrose",
+              "value": 9.5
+            },
+            {
+              "name": "Burton",
+              "value": 8.1
+            },
+            {
+              "name": "Clio",
+              "value": 7.6
+            },
+            {
+              "name": "Davison",
+              "value": 7.0
+            },
+            {
+              "name": "Grand Blanc",
+              "value": 6.0
+            },
+            {
+              "name": "Swartz Creek",
+              "value": 5.8
+            },
+            {
+              "name": "Fenton",
+              "value": 5.3
+            },
+            {
+              "name": "Flushing",
+              "value": 5.3
+            },
+            {
+              "name": "Linden",
+              "value": 5.1
+            }
+          ]
+        },
+        {
+          "label": "Currently smoke",
+          "unit": "%",
+          "values": [
+            {
+              "name": "Burton",
+              "value": 19.3
+            },
+            {
+              "name": "Genesee County",
+              "value": 17.0
+            }
+          ],
+          "cities": [
+            {
+              "name": "Flint",
+              "value": 25.3
+            },
+            {
+              "name": "Mount Morris",
+              "value": 24.6
+            },
+            {
+              "name": "Montrose",
+              "value": 23.5
+            },
+            {
+              "name": "Burton",
+              "value": 19.3
+            },
+            {
+              "name": "Clio",
+              "value": 17.8
+            },
+            {
+              "name": "Davison",
+              "value": 16.9
+            },
+            {
+              "name": "Swartz Creek",
+              "value": 13.9
+            },
+            {
+              "name": "Grand Blanc",
+              "value": 13.1
+            },
+            {
+              "name": "Flushing",
+              "value": 13.0
+            },
+            {
+              "name": "Fenton",
+              "value": 12.6
+            },
+            {
+              "name": "Linden",
+              "value": 12.5
+            }
+          ]
+        },
+        {
+          "label": "Obesity",
+          "unit": "%",
+          "values": [
+            {
+              "name": "Burton",
+              "value": 40.8
+            },
+            {
+              "name": "Genesee County",
+              "value": 40.6
+            }
+          ],
+          "cities": [
+            {
+              "name": "Flint",
+              "value": 50.5
+            },
+            {
+              "name": "Mount Morris",
+              "value": 45.5
+            },
+            {
+              "name": "Montrose",
+              "value": 43.1
+            },
+            {
+              "name": "Burton",
+              "value": 40.8
+            },
+            {
+              "name": "Clio",
+              "value": 39.1
+            },
+            {
+              "name": "Davison",
+              "value": 38.8
+            },
+            {
+              "name": "Swartz Creek",
+              "value": 36.4
+            },
+            {
+              "name": "Flushing",
+              "value": 35.8
+            },
+            {
+              "name": "Grand Blanc",
+              "value": 35.8
+            },
+            {
+              "name": "Fenton",
+              "value": 34.8
+            },
+            {
+              "name": "Linden",
+              "value": 34.4
+            }
+          ]
+        },
+        {
+          "label": "Diabetes",
+          "unit": "%",
+          "values": [
+            {
+              "name": "Burton",
+              "value": 12.8
+            },
+            {
+              "name": "Genesee County",
+              "value": 13.2
+            }
+          ],
+          "cities": [
+            {
+              "name": "Flint",
+              "value": 19.3
+            },
+            {
+              "name": "Mount Morris",
+              "value": 14.0
+            },
+            {
+              "name": "Montrose",
+              "value": 13.9
+            },
+            {
+              "name": "Burton",
+              "value": 12.8
+            },
+            {
+              "name": "Davison",
+              "value": 12.3
+            },
+            {
+              "name": "Clio",
+              "value": 12.1
+            },
+            {
+              "name": "Swartz Creek",
+              "value": 11.4
+            },
+            {
+              "name": "Flushing",
+              "value": 11.3
+            },
+            {
+              "name": "Grand Blanc",
+              "value": 11.0
+            },
+            {
+              "name": "Linden",
+              "value": 10.5
+            },
+            {
+              "name": "Fenton",
+              "value": 9.0
+            }
+          ]
+        },
+        {
+          "label": "High blood pressure",
+          "unit": "%",
+          "values": [
+            {
+              "name": "Burton",
+              "value": 37.9
+            },
+            {
+              "name": "Genesee County",
+              "value": 39.0
+            }
+          ],
+          "cities": [
+            {
+              "name": "Flint",
+              "value": 46.5
+            },
+            {
+              "name": "Montrose",
+              "value": 38.7
+            },
+            {
+              "name": "Mount Morris",
+              "value": 38.2
+            },
+            {
+              "name": "Burton",
+              "value": 37.9
+            },
+            {
+              "name": "Swartz Creek",
+              "value": 37.3
+            },
+            {
+              "name": "Davison",
+              "value": 37.2
+            },
+            {
+              "name": "Clio",
+              "value": 37.0
+            },
+            {
+              "name": "Flushing",
+              "value": 37.0
+            },
+            {
+              "name": "Linden",
+              "value": 36.0
+            },
+            {
+              "name": "Grand Blanc",
+              "value": 35.3
+            },
+            {
+              "name": "Fenton",
+              "value": 31.4
+            }
+          ]
+        }
+      ],
+      "citiesLede": "Health challenges don't stop at city limits. Seeing how Genesee County communities compare helps the county, Burton, and its neighbors focus resources and tackle these together. Burton is highlighted; these are model-based estimates, so small differences aren't meaningful."
+    }
+  ],
+  "source": "CDC PLACES: Local Data for Better Health, 2025 release (model-based small-area estimates from the Behavioral Risk Factor Surveillance System). Burton place FIPS 2612060; Genesee County FIPS 26049. The 'Uninsured rate ... by year' line is a separate source: U.S. Census ACS 5-year, table B27001 (working-age adults 19-64), non-overlapping vintages.",
+  "links": [
+    {
+      "text": "CDC PLACES",
+      "href": "https://www.cdc.gov/places/"
+    },
+    {
+      "text": "Health & support resources (Resident Guide)",
+      "href": "#guide/help"
+    }
+  ],
+  "notes": [
+    "Estimates cover Burton's adult population (city total ~29,715).",
+    "These are model-based ESTIMATES of how common each condition or behaviour is among Burton adults, not counts of diagnosed residents. They come from CDC's PLACES program, which projects national survey (BRFSS) results down to each community (2025 release).",
+    "The 'Uninsured rate, working-age adults (19-64), by year' line is from the U.S. Census ACS (5-year survey) -- a different source and method than the CDC PLACES estimates, shown at non-overlapping years so the points are comparable. It is not the same series as the PLACES 'Without health insurance (18-64)' figure.",
+    "Every figure is shown against Genesee County (and, in the cities view, alongside other county communities) so it reads as context. Small differences fall within the estimates' margin of error.",
+    "Need care or help? See the Health & support resources in the Resident Guide."
+  ]
+}

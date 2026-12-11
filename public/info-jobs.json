@@ -1,0 +1,185 @@
+{
+  "title": "Jobs & Employers",
+  "subtitle": "Genesee County employment, Census County Business Patterns 2023 + BLS",
+  "stats": [
+    {
+      "label": "Establishments",
+      "value": "7,733",
+      "hint": "Genesee County, 2023"
+    },
+    {
+      "label": "Paid employees",
+      "value": "121,033",
+      "hint": "Genesee County, 2023"
+    },
+    {
+      "label": "Annual payroll",
+      "value": "$6.15B",
+      "hint": "Genesee County, 2023"
+    },
+    {
+      "label": "Average annual wage",
+      "value": "$50.8K",
+      "hint": "payroll / employees, 2023"
+    },
+    {
+      "label": "Unemployment rate",
+      "value": "5.8%",
+      "hint": "Genesee County, August 2026"
+    }
+  ],
+  "charts": [
+    {
+      "type": "bars",
+      "title": "Jobs by industry (Genesee County, 2023)",
+      "unit": "",
+      "series": [
+        {
+          "label": "Health care & social assistance",
+          "value": 25273
+        },
+        {
+          "label": "Retail trade",
+          "value": 18788
+        },
+        {
+          "label": "Accommodation & food service",
+          "value": 14941
+        },
+        {
+          "label": "Manufacturing",
+          "value": 13047
+        },
+        {
+          "label": "Administrative & waste services",
+          "value": 9707
+        },
+        {
+          "label": "Construction",
+          "value": 6704
+        },
+        {
+          "label": "Other services",
+          "value": 6472
+        },
+        {
+          "label": "Wholesale trade",
+          "value": 6001
+        },
+        {
+          "label": "Professional & technical",
+          "value": 4409
+        },
+        {
+          "label": "Finance & insurance",
+          "value": 3765
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Average annual wage by industry",
+      "unit": "$",
+      "series": [
+        {
+          "label": "Company management",
+          "value": 88180
+        },
+        {
+          "label": "Construction",
+          "value": 76744
+        },
+        {
+          "label": "Wholesale trade",
+          "value": 76540
+        },
+        {
+          "label": "Finance & insurance",
+          "value": 73738
+        },
+        {
+          "label": "Manufacturing",
+          "value": 72555
+        },
+        {
+          "label": "Professional & technical",
+          "value": 63059
+        },
+        {
+          "label": "Health care & social assistance",
+          "value": 56722
+        },
+        {
+          "label": "Real estate",
+          "value": 46352
+        },
+        {
+          "label": "Transportation & warehousing",
+          "value": 45685
+        },
+        {
+          "label": "Administrative & waste services",
+          "value": 40634
+        }
+      ]
+    },
+    {
+      "type": "trend",
+      "title": "Unemployment rate (Genesee County, annual avg)",
+      "unit": "%",
+      "points": [
+        {
+          "x": "2017",
+          "y": 5.6
+        },
+        {
+          "x": "2018",
+          "y": 4.9
+        },
+        {
+          "x": "2019",
+          "y": 5.0
+        },
+        {
+          "x": "2020",
+          "y": 11.4
+        },
+        {
+          "x": "2021",
+          "y": 7.1
+        },
+        {
+          "x": "2022",
+          "y": 5.3
+        },
+        {
+          "x": "2023",
+          "y": 4.9
+        },
+        {
+          "x": "2024",
+          "y": 5.6
+        },
+        {
+          "x": "2025",
+          "y": 6.4
+        }
+      ]
+    }
+  ],
+  "source": "U.S. Census County Business Patterns 2023 (establishments, employment, payroll by NAICS sector) and U.S. Bureau of Labor Statistics Local Area Unemployment Statistics (county unemployment rate). Genesee County, MI (FIPS 26049).",
+  "links": [
+    {
+      "text": "Census County Business Patterns",
+      "href": "https://www.census.gov/programs-surveys/cbp.html"
+    },
+    {
+      "text": "BLS Local Area Unemployment",
+      "href": "https://www.bls.gov/lau/"
+    }
+  ],
+  "notes": [
+    "These figures are for all of Genesee County, not Burton alone, the federal business and labor series are not published at the city level. Burton is one of the county's communities.",
+    "Establishment, employment, and payroll counts exclude most government, agricultural, and self-employed workers (a County Business Patterns convention)."
+  ]
+}

@@ -1,0 +1,128 @@
+{
+  "title": "Broadband Access",
+  "subtitle": "Home internet availability in Burton: FCC National Broadband Map (2025-12-31)",
+  "stats": [
+    {
+      "label": "Broadband-serviceable homes",
+      "value": "14,416",
+      "hint": "FCC, 2025-12-31"
+    },
+    {
+      "label": "Have 100/20 Mbps access",
+      "value": "100%",
+      "hint": "FCC broadband benchmark"
+    },
+    {
+      "label": "Have 250/25 Mbps",
+      "value": "100%"
+    },
+    {
+      "label": "Have gigabit access",
+      "value": "48.1%",
+      "hint": "1000/100 Mbps"
+    },
+    {
+      "label": "Home-internet providers",
+      "value": "9",
+      "hint": "6 wired/wireless + 3 satellite"
+    },
+    {
+      "label": "Households with broadband",
+      "value": "85.5%",
+      "hint": "actually subscribe (Census ACS)"
+    }
+  ],
+  "charts": [
+    {
+      "type": "bars",
+      "title": "Home internet availability by speed",
+      "unit": "%",
+      "series": [
+        {
+          "label": "25 / 3 Mbps",
+          "value": 100.0
+        },
+        {
+          "label": "100 / 20 Mbps",
+          "value": 100.0
+        },
+        {
+          "label": "250 / 25 Mbps",
+          "value": 100.0
+        },
+        {
+          "label": "Gigabit (1000 / 100)",
+          "value": 48.1
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Availability by technology (100/20 Mbps)",
+      "unit": "%",
+      "series": [
+        {
+          "label": "Cable",
+          "value": 99.8
+        },
+        {
+          "label": "Licensed Fixed Wireless",
+          "value": 24.0
+        },
+        {
+          "label": "Copper",
+          "value": 8.8
+        },
+        {
+          "label": "Fiber",
+          "value": 1.4
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Where each provider reaches (% of Burton homes)",
+      "unit": "%",
+      "series": [
+        {
+          "label": "Comcast (Xfinity)",
+          "value": 99.8
+        },
+        {
+          "label": "T-Mobile Home Internet",
+          "value": 78.4
+        },
+        {
+          "label": "AT&T",
+          "value": 68.4
+        },
+        {
+          "label": "Verizon",
+          "value": 57.1
+        },
+        {
+          "label": "Charter (Spectrum)",
+          "value": 1.6
+        },
+        {
+          "label": "Bitwise",
+          "value": 1.5
+        }
+      ]
+    }
+  ],
+  "source": "FCC National Broadband Map (Broadband Data Collection), fixed residential availability, Burton city, as of 2025-12-31.",
+  "links": [
+    {
+      "text": "Look up your address on the FCC National Broadband Map",
+      "href": "https://broadbandmap.fcc.gov/area-summary/fixed?type=place&geoid=2612060"
+    }
+  ],
+  "notes": [
+    "Availability = where service can be ordered (reported by providers), not actual speeds or price, the FCC collects no pricing data.",
+    "\"Broadband\" is the FCC benchmark of 100/20 Mbps. Speed figures are the share of broadband-serviceable homes with reported access at each speed.",
+    "Satellite (HughesNet (EchoStar), Viasat, Starlink (SpaceX)) reaches all of Burton, so it is counted but not charted with the wired/wireless providers most homes actually choose between.",
+    "\"Households with broadband\" is actual subscriptions (US Census ACS 2023), a different measure than availability. Not endorsed by the Census Bureau.",
+    "Source: FCC National Broadband Map. This product is not endorsed or certified by the FCC."
+  ]
+}

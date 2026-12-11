@@ -1,0 +1,693 @@
+{
+  "_source": "City of Burton BS&A Tax module and Assessing module, read-only aggregate export. Levy = sum of billed tax lines by taxing unit; City millage = tax unit classification 7 excluding the DDA district levy; homestead median = class 401 parcels with a 100 percent principal residence exemption. Taxable value = March Board of Review taxable value on the roll; history from ParcelPreviousYearTotals.",
+  "extracted": "2026-12-10",
+  "tax_year": 2026,
+  "city_mills": 13.2394,
+  "city_lines": [
+    {
+      "code": "POLICE OP",
+      "mills": 6.3197,
+      "levy": 5517094,
+      "parcels": 16571
+    },
+    {
+      "code": "UNIT OP",
+      "mills": 4.0,
+      "levy": 3491994,
+      "parcels": 16571
+    },
+    {
+      "code": "POLICE",
+      "mills": 1.9475,
+      "levy": 1700119,
+      "parcels": 16571
+    },
+    {
+      "code": "FIRE",
+      "mills": 0.9722,
+      "levy": 848672,
+      "parcels": 16571
+    }
+  ],
+  "levy_by_unit": [
+    {
+      "code": "POLICE OP",
+      "classification": 7,
+      "season": 0,
+      "mills": 6.3197,
+      "levy": 5517094,
+      "parcels": 16571
+    },
+    {
+      "code": "SE TAX",
+      "classification": 1,
+      "season": 0,
+      "mills": 6.0,
+      "levy": 5178065,
+      "parcels": 16572
+    },
+    {
+      "code": "COUNTY OP",
+      "classification": 6,
+      "season": 0,
+      "mills": 5.3003,
+      "levy": 4627152,
+      "parcels": 16571
+    },
+    {
+      "code": "UNIT OP",
+      "classification": 7,
+      "season": 0,
+      "mills": 4.0,
+      "levy": 3491994,
+      "parcels": 16571
+    },
+    {
+      "code": "SO TAX",
+      "classification": 2,
+      "season": 1,
+      "mills": 18.0,
+      "levy": 3092737,
+      "parcels": 14589
+    },
+    {
+      "code": "SO TAX",
+      "classification": 2,
+      "season": 0,
+      "mills": 18.0,
+      "levy": 2877681,
+      "parcels": 14033
+    },
+    {
+      "code": "SCH DT",
+      "classification": 3,
+      "season": 0,
+      "mills": 6.5,
+      "levy": 2690573,
+      "parcels": 14032
+    },
+    {
+      "code": "SCH DT",
+      "classification": 3,
+      "season": 1,
+      "mills": 6.5,
+      "levy": 2039537,
+      "parcels": 12618
+    },
+    {
+      "code": "SPEC ED",
+      "classification": 9,
+      "season": 0,
+      "mills": 2.3103,
+      "levy": 2016847,
+      "parcels": 16571
+    },
+    {
+      "code": "POLICE",
+      "classification": 7,
+      "season": 0,
+      "mills": 1.9475,
+      "levy": 1700119,
+      "parcels": 16571
+    },
+    {
+      "code": "MOTT OP",
+      "classification": 8,
+      "season": 0,
+      "mills": 1.9099,
+      "levy": 1667294,
+      "parcels": 16571
+    },
+    {
+      "code": "MTA",
+      "classification": 6,
+      "season": 1,
+      "mills": 1.5158,
+      "levy": 1323249,
+      "parcels": 16572
+    },
+    {
+      "code": "FIRE",
+      "classification": 7,
+      "season": 0,
+      "mills": 0.9722,
+      "levy": 848672,
+      "parcels": 16571
+    },
+    {
+      "code": "HEALTH SERVICES",
+      "classification": 6,
+      "season": 1,
+      "mills": 0.9621,
+      "levy": 839859,
+      "parcels": 16572
+    },
+    {
+      "code": "LIBRARY",
+      "classification": 10,
+      "season": 1,
+      "mills": 0.9516,
+      "levy": 830694,
+      "parcels": 16572
+    },
+    {
+      "code": "CULTURE",
+      "classification": 6,
+      "season": 1,
+      "mills": 0.9256,
+      "levy": 807996,
+      "parcels": 16572
+    },
+    {
+      "code": "VOC ED",
+      "classification": 9,
+      "season": 0,
+      "mills": 0.9234,
+      "levy": 806070,
+      "parcels": 16571
+    },
+    {
+      "code": "MENTAL HEALTH",
+      "classification": 6,
+      "season": 1,
+      "mills": 0.9178,
+      "levy": 801186,
+      "parcels": 16572
+    },
+    {
+      "code": "PARKS",
+      "classification": 6,
+      "season": 1,
+      "mills": 0.7371,
+      "levy": 643432,
+      "parcels": 16572
+    },
+    {
+      "code": "SENIOR CENTER",
+      "classification": 6,
+      "season": 1,
+      "mills": 0.6734,
+      "levy": 587821,
+      "parcels": 16572
+    },
+    {
+      "code": "MOTT DT",
+      "classification": 8,
+      "season": 0,
+      "mills": 0.6,
+      "levy": 523749,
+      "parcels": 16571
+    },
+    {
+      "code": "SCH B-S",
+      "classification": 5,
+      "season": 1,
+      "mills": 2.7838,
+      "levy": 511656,
+      "parcels": 6145
+    },
+    {
+      "code": "PARA MD",
+      "classification": 6,
+      "season": 1,
+      "mills": 0.466,
+      "levy": 406756,
+      "parcels": 16572
+    },
+    {
+      "code": "AIRPORT",
+      "classification": 6,
+      "season": 1,
+      "mills": 0.466,
+      "levy": 406756,
+      "parcels": 16572
+    },
+    {
+      "code": "ISD OP",
+      "classification": 9,
+      "season": 0,
+      "mills": 0.3964,
+      "levy": 345990,
+      "parcels": 16571
+    },
+    {
+      "code": "SCH- DEBT",
+      "classification": 3,
+      "season": 1,
+      "mills": 2.9,
+      "levy": 345532,
+      "parcels": 1968
+    },
+    {
+      "code": "SCH B-S",
+      "classification": 5,
+      "season": 0,
+      "mills": 0.9915,
+      "levy": 231684,
+      "parcels": 5590
+    },
+    {
+      "code": "ANIMALC",
+      "classification": 6,
+      "season": 1,
+      "mills": 0.1922,
+      "levy": 167724,
+      "parcels": 16572
+    },
+    {
+      "code": "VETERANS",
+      "classification": 6,
+      "season": 1,
+      "mills": 0.0966,
+      "levy": 84263,
+      "parcels": 16572
+    },
+    {
+      "code": "MSU EXT",
+      "classification": 6,
+      "season": 1,
+      "mills": 0.0786,
+      "levy": 68551,
+      "parcels": 16572
+    },
+    {
+      "code": "DDA",
+      "classification": 7,
+      "season": 0,
+      "mills": 1.8673,
+      "levy": 46060,
+      "parcels": 3606
+    },
+    {
+      "code": "SCH - DEBT",
+      "classification": 3,
+      "season": 1,
+      "mills": 2.9,
+      "levy": 25092,
+      "parcels": 2
+    }
+  ],
+  "homestead": {
+    "parcels": 8994,
+    "median_city_tax": 653.57
+  },
+  "collection": {
+    "as_of": "2026-12-10",
+    "summer_due": "2026-09-30",
+    "winter_due": "2027-03-01",
+    "summer": {
+      "parcels_billed": 13917,
+      "billed": 35386780,
+      "owed": 3287333,
+      "parcels_unpaid": 1842
+    },
+    "winter": {
+      "billed": 13458693,
+      "owed": 13061508,
+      "parcels_paid": 704
+    },
+    "weekly_receipts_summer": [
+      {
+        "week_start": "2026-07-01",
+        "amount": 91977,
+        "receipts": 79
+      },
+      {
+        "week_start": "2026-07-05",
+        "amount": 912670,
+        "receipts": 525
+      },
+      {
+        "week_start": "2026-07-12",
+        "amount": 937934,
+        "receipts": 422
+      },
+      {
+        "week_start": "2026-07-19",
+        "amount": 1081282,
+        "receipts": 328
+      },
+      {
+        "week_start": "2026-07-26",
+        "amount": 512594,
+        "receipts": 320
+      },
+      {
+        "week_start": "2026-08-02",
+        "amount": 412686,
+        "receipts": 229
+      },
+      {
+        "week_start": "2026-08-09",
+        "amount": 747009,
+        "receipts": 453
+      },
+      {
+        "week_start": "2026-08-16",
+        "amount": 1083564,
+        "receipts": 455
+      },
+      {
+        "week_start": "2026-08-24",
+        "amount": 1895389,
+        "receipts": 541
+      },
+      {
+        "week_start": "2026-08-30",
+        "amount": 1293447,
+        "receipts": 490
+      },
+      {
+        "week_start": "2026-09-06",
+        "amount": 1744613,
+        "receipts": 702
+      },
+      {
+        "week_start": "2026-09-13",
+        "amount": 2105731,
+        "receipts": 693
+      },
+      {
+        "week_start": "2026-09-20",
+        "amount": 5369551,
+        "receipts": 1285
+      },
+      {
+        "week_start": "2026-09-27",
+        "amount": 13442235,
+        "receipts": 5662
+      },
+      {
+        "week_start": "2026-10-04",
+        "amount": 129188,
+        "receipts": 76
+      },
+      {
+        "week_start": "2026-10-11",
+        "amount": 91949,
+        "receipts": 46
+      },
+      {
+        "week_start": "2026-10-18",
+        "amount": 106439,
+        "receipts": 45
+      },
+      {
+        "week_start": "2026-10-25",
+        "amount": 48056,
+        "receipts": 69
+      },
+      {
+        "week_start": "2026-11-02",
+        "amount": 86539,
+        "receipts": 31
+      },
+      {
+        "week_start": "2026-11-09",
+        "amount": 15339,
+        "receipts": 22
+      },
+      {
+        "week_start": "2026-11-15",
+        "amount": 34839,
+        "receipts": 21
+      },
+      {
+        "week_start": "2026-11-23",
+        "amount": 18461,
+        "receipts": 12
+      },
+      {
+        "week_start": "2026-11-30",
+        "amount": 31937,
+        "receipts": 29
+      },
+      {
+        "week_start": "2026-12-06",
+        "amount": 47244,
+        "receipts": 26
+      }
+    ],
+    "payment_sources_summer": [
+      {
+        "source": "CR",
+        "amount": 29356901,
+        "receipts": 11333
+      },
+      {
+        "source": "",
+        "amount": 11074,
+        "receipts": 12
+      },
+      {
+        "source": "IS",
+        "amount": 2872699,
+        "receipts": 1216
+      }
+    ]
+  },
+  "taxable_value": {
+    "year": 2026,
+    "total": 895540516,
+    "sev": 1293714100,
+    "by_group": [
+      {
+        "group": "Commercial",
+        "parcels": 721,
+        "taxable": 159558091,
+        "sev": 202047100
+      },
+      {
+        "group": "Residential",
+        "parcels": 12703,
+        "taxable": 605042919,
+        "sev": 951286900
+      },
+      {
+        "group": "Personal property (business and utility)",
+        "parcels": 243,
+        "taxable": 75349400,
+        "sev": 75349400
+      },
+      {
+        "group": "Industrial",
+        "parcels": 206,
+        "taxable": 55590106,
+        "sev": 65030700
+      }
+    ],
+    "history": [
+      {
+        "year": 2010,
+        "taxable": 664438434,
+        "sev": 685856660
+      },
+      {
+        "year": 2011,
+        "taxable": 617971903,
+        "sev": 629214920
+      },
+      {
+        "year": 2012,
+        "taxable": 557861933,
+        "sev": 564521818
+      },
+      {
+        "year": 2013,
+        "taxable": 545213094,
+        "sev": 554049305
+      },
+      {
+        "year": 2014,
+        "taxable": 535211453,
+        "sev": 557529765
+      },
+      {
+        "year": 2015,
+        "taxable": 538994040,
+        "sev": 577435700
+      },
+      {
+        "year": 2016,
+        "taxable": 541834526,
+        "sev": 614064200
+      },
+      {
+        "year": 2017,
+        "taxable": 551922695,
+        "sev": 652657950
+      },
+      {
+        "year": 2018,
+        "taxable": 575821199,
+        "sev": 679758112
+      },
+      {
+        "year": 2019,
+        "taxable": 615583803,
+        "sev": 740499195
+      },
+      {
+        "year": 2020,
+        "taxable": 648000118,
+        "sev": 811781800
+      },
+      {
+        "year": 2021,
+        "taxable": 676163696,
+        "sev": 864799300
+      },
+      {
+        "year": 2022,
+        "taxable": 702361368,
+        "sev": 919172800
+      },
+      {
+        "year": 2023,
+        "taxable": 753545796,
+        "sev": 1041642200
+      },
+      {
+        "year": 2024,
+        "taxable": 813987953,
+        "sev": 1174609300
+      },
+      {
+        "year": 2025,
+        "taxable": 857669350,
+        "sev": 1228031600
+      },
+      {
+        "year": 2026,
+        "taxable": 895540516,
+        "sev": 1293714100
+      }
+    ]
+  },
+  "collection_history": {
+    "as_of": "2026-12-10",
+    "from": 2021,
+    "to": 2026,
+    "note": "Per roll year and season: billed and still owed from Parcels (tax_billed, base_tax_left); paid_by_due, paid_within_90 and paid_to_date are net ReceiptHeaders.amt (all transaction codes) posted by the due date, within 90 days of it, and to date. A season appears only after its due date; paid_within_90 is null until 90 days have passed.",
+    "years": [
+      {
+        "tax_year": 2021,
+        "summer": {
+          "due": "2021-09-30",
+          "parcels_billed": 13786,
+          "billed": 27299642,
+          "owed": 1711398,
+          "paid_by_due": 24230848,
+          "paid_within_90": 24972063,
+          "paid_to_date": 25658960
+        },
+        "winter": {
+          "due": "2022-02-28",
+          "parcels_billed": 13820,
+          "billed": 10041630,
+          "owed": 1134668,
+          "paid_by_due": 8701210,
+          "paid_within_90": 8884819,
+          "paid_to_date": 8908598
+        }
+      },
+      {
+        "tax_year": 2022,
+        "summer": {
+          "due": "2022-09-30",
+          "parcels_billed": 14067,
+          "billed": 28411106,
+          "owed": 1814761,
+          "paid_by_due": 25266302,
+          "paid_within_90": 26077678,
+          "paid_to_date": 26660273
+        },
+        "winter": {
+          "due": "2023-02-28",
+          "parcels_billed": 14010,
+          "billed": 10495333,
+          "owed": 1104447,
+          "paid_by_due": 9349300,
+          "paid_within_90": 9365450,
+          "paid_to_date": 9391745
+        }
+      },
+      {
+        "tax_year": 2023,
+        "summer": {
+          "due": "2023-10-02",
+          "parcels_billed": 13982,
+          "billed": 30320886,
+          "owed": 1808080,
+          "paid_by_due": 27360350,
+          "paid_within_90": 28124178,
+          "paid_to_date": 28576515
+        },
+        "winter": {
+          "due": "2024-02-29",
+          "parcels_billed": 13921,
+          "billed": 11216789,
+          "owed": 1027323,
+          "paid_by_due": 10153842,
+          "paid_within_90": 10176024,
+          "paid_to_date": 10190537
+        }
+      },
+      {
+        "tax_year": 2024,
+        "summer": {
+          "due": "2024-09-30",
+          "parcels_billed": 13949,
+          "billed": 31598201,
+          "owed": 1895950,
+          "paid_by_due": 28527361,
+          "paid_within_90": 29236040,
+          "paid_to_date": 29770899
+        },
+        "winter": {
+          "due": "2025-02-28",
+          "parcels_billed": 13874,
+          "billed": 12861014,
+          "owed": 1212165,
+          "paid_by_due": 11636105,
+          "paid_within_90": 11644299,
+          "paid_to_date": 11651354
+        }
+      },
+      {
+        "tax_year": 2025,
+        "summer": {
+          "due": "2025-09-30",
+          "parcels_billed": 13933,
+          "billed": 33987711,
+          "owed": 2462599,
+          "paid_by_due": 30330032,
+          "paid_within_90": 31066223,
+          "paid_to_date": 31600942
+        },
+        "winter": {
+          "due": "2026-03-02",
+          "parcels_billed": 13831,
+          "billed": 12589761,
+          "owed": 1606763,
+          "paid_by_due": 10928751,
+          "paid_within_90": 10982617,
+          "paid_to_date": 10983299
+        }
+      },
+      {
+        "tax_year": 2026,
+        "summer": {
+          "due": "2026-09-30",
+          "parcels_billed": 13917,
+          "billed": 35386780,
+          "owed": 3287333,
+          "paid_by_due": 31453310,
+          "paid_within_90": null,
+          "paid_to_date": 32130525
+        },
+        "winter": null
+      }
+    ]
+  }
+}

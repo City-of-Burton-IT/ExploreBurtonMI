@@ -1,0 +1,102 @@
+name: Apply approved listing request
+
+# Phase 2 of the #3 listing-request apply path (#66). A Power Automate flow on the
+# "Explore Burton Listing Requests" SharePoint list (item modified, Status=Approved)
+# fires a repository_dispatch carrying the row fields; this workflow applies the
+# approved change to the committed data and regenerates the public data on a review
+# branch. A scoped LISTING_PR_TOKEN opens the pull request; without it, the run summary
+# links to GitHub's compare/PR page for a reviewer. Merging the PR triggers the normal
+# Pages deploy. The flow marks non-add rows Applied after dispatch (no Graph credential
+# needed cloud-side).
+#
+# Add-new ("Add my business") rows stay in the private SharePoint review surface.
+# The flow must leave them Approved for private vetting. They are never written to
+# this public repository or its Actions artifacts/logs.
+on:
+  repository_dispatch:
+    types: [apply-listing]
+
+# Serialize applies so two near-simultaneous approvals can't race on git push.
+concurrency:
+  group: apply-listing
+  cancel-in-progress: false
+
+permissions: {}
+
+jobs:
+  apply:
+    name: apply
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write  # push the generated change to a non-production review branch
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v5
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: '3.12'
+
+      - name: Install pipeline deps
+        run: pip install -r pipeline/requirements.txt
+
+      - name: Write the dispatch payload to a file
+        env:
+          # The row fields the flow sent. toJSON serializes the object safely; the
+          # value goes via env (not inline) to avoid any script-injection surface.
+          PAYLOAD: ${{ toJSON(github.event.client_payload) }}
+        run: printf '%s' "$PAYLOAD" > payload.json
+
+      # Gate the auto-apply path on the tests covering exactly the code it runs
+      # (pipeline merge/validate/emit + the sync script). A regression here would
+      # otherwise surface as bad public data, not a failed check.
+      - name: Run pipeline + sync tests
+        run: pytest pipeline/test tools/test_sync_listing_requests.py -q
+
+      - name: Apply the approved row to committed data
+        run: python tools/sync_listing_requests.py --payload-file payload.json
+
+      - name: Commit to a review branch if anything changed
+        id: commit
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          rm -f payload.json
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          gh auth setup-git
+          BRANCH="automation/listing-${GITHUB_RUN_ID}-${GITHUB_RUN_ATTEMPT}"
+          git switch -c "$BRANCH"
+          git add pipeline/data/overrides.json public/
+          if git diff --cached --quiet; then
+            echo "No public data change to propose."
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+            exit 0
+          fi
+          git commit -m "data: apply approved listing request (#3 auto-apply via #66)"
+          git push --set-upstream origin "$BRANCH"
+          echo "branch=$BRANCH" >> "$GITHUB_OUTPUT"
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+      - name: Open the review pull request when scoped automation is configured
+        if: steps.commit.outputs.changed == 'true'
+        env:
+          # The repository intentionally prevents GITHUB_TOKEN from creating or
+          # approving PRs. Configure a fine-grained, expiring token with only
+          # Pull requests: write as LISTING_PR_TOKEN; branch pushes continue to
+          # use the job-scoped GITHUB_TOKEN with only contents: write.
+          GH_TOKEN: ${{ secrets.LISTING_PR_TOKEN }}
+          BRANCH: ${{ steps.commit.outputs.branch }}
+        run: |
+          if [ -z "${GH_TOKEN:-}" ]; then
+            COMPARE_URL="${GITHUB_SERVER_URL}/${GITHUB_REPOSITORY}/compare/main...${BRANCH}?expand=1"
+            echo "LISTING_PR_TOKEN is not configured; the review branch was pushed but no pull request was opened." >> "$GITHUB_STEP_SUMMARY"
+            echo "[Open the review pull request](${COMPARE_URL})" >> "$GITHUB_STEP_SUMMARY"
+            exit 0
+          fi
+          gh pr create \
+            --base main \
+            --head "$BRANCH" \
+            --title "data: review approved listing request" \
+            --body "Automated proposal from an approved SharePoint listing request. Review the public-data diff before merging."

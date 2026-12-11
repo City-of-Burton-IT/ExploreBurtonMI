@@ -1,0 +1,2 @@
+requests>=2.33
+pytest>=9.0.3

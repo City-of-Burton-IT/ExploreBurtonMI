@@ -1,0 +1,637 @@
+{
+  "title": "Home Sale Prices",
+  "subtitle": "What homes in Burton actually sell for, by neighbourhood, from the City Assessor's sales records",
+  "lastUpdated": "2026-10-15",
+  "stats": [
+    {
+      "label": "Arms-length home sales, last 24 months",
+      "value": "621",
+      "hint": "October 2024 to October 2026; includes bundled transactions counted once"
+    },
+    {
+      "label": "Citywide median sale price",
+      "value": "$154,950",
+      "hint": "single-property sales only; half sold for less, half for more"
+    },
+    {
+      "label": "Citywide median price per sq ft",
+      "value": "$134",
+      "hint": "finished residential floor area from the Assessing record; single-property sales only"
+    },
+    {
+      "label": "Est. City tax on the median home",
+      "value": "$1,026 a year",
+      "hint": "taxable value $77,475 at 13.24 City mills"
+    },
+    {
+      "label": "Change vs the prior 24 months",
+      "value": "+3%",
+      "hint": "prior median $149,900"
+    },
+    {
+      "label": "Neighbourhoods with a shown price",
+      "value": "23 of 23",
+      "hint": "block groups with at least 5 single-property sales"
+    }
+  ],
+  "charts": [
+    {
+      "type": "trend",
+      "title": "Citywide median sale price by half-year",
+      "unit": "$",
+      "points": [
+        {
+          "x": "2022 H2",
+          "y": 133000
+        },
+        {
+          "x": "2023 H1",
+          "y": 140000
+        },
+        {
+          "x": "2023 H2",
+          "y": 157500
+        },
+        {
+          "x": "2024 H1",
+          "y": 150000
+        },
+        {
+          "x": "2024 H2",
+          "y": 160000
+        },
+        {
+          "x": "2025 H1",
+          "y": 150000
+        },
+        {
+          "x": "2025 H2",
+          "y": 167250
+        },
+        {
+          "x": "2026 H1",
+          "y": 128000
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Home sales by price, last 24 months",
+      "series": [
+        {
+          "label": "Under $100k",
+          "value": 158
+        },
+        {
+          "label": "$100k to $150k",
+          "value": 124
+        },
+        {
+          "label": "$150k to $200k",
+          "value": 111
+        },
+        {
+          "label": "$200k to $300k",
+          "value": 165
+        },
+        {
+          "label": "$300k and up",
+          "value": 42
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "Sale prices by neighbourhood (Census block group), last 24 months",
+      "columns": [
+        "Block group",
+        "School district",
+        "Sales",
+        "Median price",
+        "Median $/sq ft",
+        "Change vs prior 24 months",
+        "Est. City tax on median home",
+        "Est. full tax bill"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "Block group 2, tract 0114.02",
+            "Grand Blanc",
+            "34",
+            "$313,000",
+            "$178",
+            "+6%",
+            "$2,072",
+            "$7,165"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 3, tract 0114.02",
+            "Grand Blanc",
+            "19",
+            "$275,000",
+            "$177",
+            "+10%",
+            "$1,820",
+            "$6,295"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 1, tract 0115.03",
+            "Kearsley",
+            "29",
+            "$234,000",
+            "$147",
+            "-4%",
+            "$1,549",
+            "$5,175"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 1, tract 0114.02",
+            "Atherton",
+            "30",
+            "$228,000",
+            "$179",
+            "+14%",
+            "$1,509",
+            "$4,772"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 1, tract 0115.02",
+            "Kearsley",
+            "23",
+            "$225,000",
+            "$146",
+            "+12%",
+            "$1,489",
+            "$4,976"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 3, tract 0115.05",
+            "Bentley",
+            "15",
+            "$215,000",
+            "$171",
+            "+3%",
+            "$1,423",
+            "$4,769"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 3, tract 0115.03",
+            "Davison",
+            "42",
+            "$205,750",
+            "$150",
+            "+9%",
+            "$1,362",
+            "$4,565"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 2, tract 0115.05",
+            "Kearsley",
+            "26",
+            "$205,000",
+            "$149",
+            "+14%",
+            "$1,357",
+            "$4,534"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 2, tract 0114.01",
+            "Atherton",
+            "15",
+            "$200,000",
+            "$156",
+            "+11%",
+            "$1,324",
+            "$4,186"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 4, tract 0113.01",
+            "Carman-Ainsworth",
+            "11",
+            "$176,000",
+            "$145",
+            "+53%",
+            "$1,165",
+            "$3,795"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 1, tract 0115.08",
+            "Atherton",
+            "42",
+            "$175,000",
+            "$147",
+            "+11%",
+            "$1,158",
+            "$3,663"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 3, tract 0115.02",
+            "Bentley",
+            "40",
+            "$160,250",
+            "$143",
+            "+0%",
+            "$1,061",
+            "$3,554"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 2, tract 0115.03",
+            "Bentley",
+            "45",
+            "$156,500",
+            "$133",
+            "+12%",
+            "$1,036",
+            "$3,471"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 1, tract 0115.05",
+            "Kearsley",
+            "13",
+            "$156,000",
+            "$123",
+            "+2%",
+            "$1,033",
+            "$3,450"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 3, tract 0113.01",
+            "Bendle",
+            "33",
+            "$125,000",
+            "$120",
+            "+17%",
+            "$827",
+            "$3,342"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 2, tract 0115.02",
+            "Bentley",
+            "8",
+            "$114,000",
+            "$124",
+            "-21%",
+            "$755",
+            "$2,529"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 1, tract 0114.01",
+            "Atherton",
+            "36",
+            "$110,000",
+            "$108",
+            "+8%",
+            "$728",
+            "$2,302"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 3, tract 0113.02",
+            "Bendle",
+            "20",
+            "$106,250",
+            "$110",
+            "-10%",
+            "$703",
+            "$2,841"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 2, tract 0115.08",
+            "Atherton",
+            "17",
+            "$100,500",
+            "$117",
+            "-3%",
+            "$665",
+            "$2,103"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 1, tract 0113.01",
+            "Carman-Ainsworth",
+            "13",
+            "$84,500",
+            "$108",
+            "+34%",
+            "$559",
+            "$1,822"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 2, tract 0113.02",
+            "Bendle",
+            "55",
+            "$79,500",
+            "$101",
+            "+12%",
+            "$526",
+            "$2,125"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 2, tract 0113.01",
+            "Bendle",
+            "37",
+            "$76,000",
+            "$94",
+            "+6%",
+            "$503",
+            "$2,032"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 1, tract 0113.02",
+            "Bendle",
+            "18",
+            "$75,700",
+            "$82",
+            "+11%",
+            "$501",
+            "$2,024"
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Who lives here: Census profile by block group (ACS 2020-2024)",
+      "columns": [
+        "Block group",
+        "Owner-occupied",
+        "Vacant units",
+        "Median rent",
+        "Median value (ACS)"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "Block group 1, tract 0113.01",
+            "9%",
+            "8%",
+            "$767",
+            "n/a"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 1, tract 0113.02",
+            "76%",
+            "10%",
+            "$738",
+            "$64,500"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 1, tract 0114.01",
+            "63%",
+            "3%",
+            "$1,361",
+            "$52,900 *"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 1, tract 0114.02",
+            "100%",
+            "0%",
+            "n/a",
+            "$176,200"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 1, tract 0115.02",
+            "94%",
+            "11%",
+            "n/a",
+            "$187,500"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 1, tract 0115.03",
+            "81%",
+            "9%",
+            "$1,231",
+            "$200,700"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 1, tract 0115.05",
+            "95%",
+            "5%",
+            "n/a",
+            "$113,800"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 1, tract 0115.08",
+            "98%",
+            "4%",
+            "n/a",
+            "$167,900"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 2, tract 0113.01",
+            "69%",
+            "12%",
+            "$1,186",
+            "$57,300"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 2, tract 0113.02",
+            "85%",
+            "6%",
+            "$1,219",
+            "$94,400"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 2, tract 0114.01",
+            "52%",
+            "3%",
+            "$1,161",
+            "$201,600"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 2, tract 0114.02",
+            "100%",
+            "3%",
+            "n/a",
+            "$305,000"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 2, tract 0115.02",
+            "82%",
+            "0%",
+            "n/a",
+            "$120,900"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 2, tract 0115.03",
+            "77%",
+            "11%",
+            "$1,006",
+            "$137,600"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 2, tract 0115.05",
+            "93%",
+            "4%",
+            "n/a",
+            "$123,700"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 2, tract 0115.08",
+            "33%",
+            "14%",
+            "$628",
+            "$90,600"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 3, tract 0113.01",
+            "82%",
+            "7%",
+            "n/a",
+            "$82,800"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 3, tract 0113.02",
+            "48%",
+            "0%",
+            "n/a",
+            "$112,000"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 3, tract 0114.02",
+            "93%",
+            "0%",
+            "n/a",
+            "$225,300"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 3, tract 0115.02",
+            "94%",
+            "3%",
+            "n/a",
+            "$123,100"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 3, tract 0115.03",
+            "90%",
+            "0%",
+            "$1,099",
+            "$163,800"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 3, tract 0115.05",
+            "87%",
+            "0%",
+            "n/a",
+            "$122,900"
+          ]
+        },
+        {
+          "cells": [
+            "Block group 4, tract 0113.01",
+            "70%",
+            "6%",
+            "$978 *",
+            "n/a"
+          ]
+        }
+      ]
+    }
+  ],
+  "source": "City of Burton Assessor sales records (BS&A), arms-length residential sales, aggregated by Census block group. Block-group boundaries from the U.S. Census Bureau (TIGERweb).",
+  "links": [
+    {
+      "text": "Look up a parcel on BS&A Online",
+      "href": "https://bsaonline.com/?uid=209"
+    },
+    {
+      "text": "Burton Assessor's Office",
+      "href": "https://www.burtonmi.gov/government/assessor2/index.php"
+    }
+  ],
+  "notes": [
+    "Turn on the \"Home sale prices (by block group)\" map overlay. Darker blue is a higher median; grey means fewer than 5 single-property sales, so no price is shown.",
+    "Only arms-length sales count: transfers the City Assessor codes as open-market sales between unrelated parties, improved homes only, with a recorded price. Family transfers, foreclosures, short sales, land contracts and bare lots are excluded.",
+    "Figures are aggregates. No individual sale, address or price is published. Sale prices are public record and can be looked up per parcel on BS&A Online.",
+    "Bundled (multi-parcel) transactions count once in sales totals but are excluded from every price median, price-range chart, price trend and tax estimate. Price statistics require at least 5 single-property sales; price per square foot also requires 5 with usable finished residential floor area.",
+    "1 qualifying sale could not be placed in a block group (address not geocoded) and is left out of every figure.",
+    "Tax estimates assume a home bought at the median price: Michigan sets taxable value to half the sale price in the year after a sale. The City figure uses the City's own millage; the full bill uses the school district's published total homestead rate and is an estimate before any exemption. See the Property Taxes dashboard for the estimator.",
+    "The school district shown contains the average location of the group's recorded single-property sales; it may not cover every property in the block group.",
+    "The Census profile is the American Community Survey 2020-2024 five-year estimate, a survey with wide margins at block-group level; a value marked * has a margin of error above half the estimate. The ACS median value is what owners say their home is worth, not a sale price."
+  ]
+}

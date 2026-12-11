@@ -1,0 +1,253 @@
+{
+  "title": "Zoning",
+  "subtitle": "How land in Burton is zoned, the city's zoning districts",
+  "stats": [
+    {
+      "label": "Zoned acres",
+      "value": "13,245",
+      "hint": "within the city"
+    },
+    {
+      "label": "Zoning districts",
+      "value": "15",
+      "hint": "distinct codes"
+    },
+    {
+      "label": "Residential",
+      "value": "75%",
+      "hint": "of zoned land"
+    },
+    {
+      "label": "Map vintage",
+      "value": "2017 + 2018 updates",
+      "hint": "City zoning map"
+    }
+  ],
+  "charts": [
+    {
+      "type": "donut",
+      "title": "Zoned land by category (acres)",
+      "series": [
+        {
+          "label": "Residential",
+          "value": 9950,
+          "color": "#f2c84b"
+        },
+        {
+          "label": "Commercial",
+          "value": 1241,
+          "color": "#d9534f"
+        },
+        {
+          "label": "Office",
+          "value": 414,
+          "color": "#4a78b5"
+        },
+        {
+          "label": "Industrial",
+          "value": 1639,
+          "color": "#9b6fb0"
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Largest districts (acres)",
+      "unit": " ac",
+      "series": [
+        {
+          "label": "R-1A",
+          "value": 3840
+        },
+        {
+          "label": "R-1B",
+          "value": 2325
+        },
+        {
+          "label": "SE",
+          "value": 1556
+        },
+        {
+          "label": "R-1C",
+          "value": 1523
+        },
+        {
+          "label": "C-2",
+          "value": 981
+        },
+        {
+          "label": "M-1",
+          "value": 943
+        },
+        {
+          "label": "M-2",
+          "value": 696
+        },
+        {
+          "label": "RO",
+          "value": 414
+        }
+      ]
+    }
+  ],
+  "tables": [
+    {
+      "title": "Zoning districts",
+      "columns": [
+        "Code",
+        "District",
+        "Category",
+        "Acres"
+      ],
+      "rows": [
+        {
+          "cells": [
+            "R-1A",
+            "Single Family Residential",
+            "Residential",
+            "3,840"
+          ],
+          "color": "#f2c84b"
+        },
+        {
+          "cells": [
+            "R-1B",
+            "Single Family Residential",
+            "Residential",
+            "2,325"
+          ],
+          "color": "#f2c84b"
+        },
+        {
+          "cells": [
+            "SE",
+            "Suburban Estate Residential",
+            "Residential",
+            "1,556"
+          ],
+          "color": "#f2c84b"
+        },
+        {
+          "cells": [
+            "R-1C",
+            "Single Family Residential",
+            "Residential",
+            "1,523"
+          ],
+          "color": "#f2c84b"
+        },
+        {
+          "cells": [
+            "C-2",
+            "General Business",
+            "Commercial",
+            "981"
+          ],
+          "color": "#d9534f"
+        },
+        {
+          "cells": [
+            "M-1",
+            "Light Industrial",
+            "Industrial",
+            "943"
+          ],
+          "color": "#9b6fb0"
+        },
+        {
+          "cells": [
+            "M-2",
+            "General Industrial",
+            "Industrial",
+            "696"
+          ],
+          "color": "#9b6fb0"
+        },
+        {
+          "cells": [
+            "RO",
+            "Restricted Office",
+            "Office",
+            "414"
+          ],
+          "color": "#4a78b5"
+        },
+        {
+          "cells": [
+            "RM",
+            "Multiple Family Residential",
+            "Residential",
+            "385"
+          ],
+          "color": "#f2c84b"
+        },
+        {
+          "cells": [
+            "RMH",
+            "Mobile Home Park",
+            "Residential",
+            "233"
+          ],
+          "color": "#f2c84b"
+        },
+        {
+          "cells": [
+            "C-4",
+            "Planned Shopping Center",
+            "Commercial",
+            "161"
+          ],
+          "color": "#d9534f"
+        },
+        {
+          "cells": [
+            "HRM",
+            "High Rise / Multiple Family Residential",
+            "Residential",
+            "88"
+          ],
+          "color": "#f2c84b"
+        },
+        {
+          "cells": [
+            "C-3",
+            "Highway Oriented Business",
+            "Commercial",
+            "63"
+          ],
+          "color": "#d9534f"
+        },
+        {
+          "cells": [
+            "C-1",
+            "Local Business",
+            "Commercial",
+            "36"
+          ],
+          "color": "#d9534f"
+        },
+        {
+          "cells": [
+            "P-1",
+            "Vehicle Parking",
+            "Parking",
+            "0"
+          ],
+          "color": "#9e9e9e"
+        }
+      ]
+    }
+  ],
+  "source": "City of Burton zoning map (via the Genesee County GCMPC Zoning_Layer); zoning districts within the city.",
+  "links": [
+    {
+      "text": "Burton zoning division (DPW)",
+      "href": "https://www.burtonmi.gov/departments/department_of_public_works/zoning_division.php"
+    }
+  ],
+  "notes": [
+    "Turn on the \"Zoning\" map overlay to see these districts on the map: each area is colored by category (residential, commercial, office, industrial). Tap an area for its district code.",
+    "From the City of Burton 2017 zoning map. Zoning is the legal land-use designation, which is not the same as how a parcel is currently used. For the authoritative, current district of a specific property, contact the Burton zoning division.",
+    "Source: GCMPC Zoning_Layer (City of Burton); a regional GIS dataset, not a live city zoning lookup. Areas rezoned since then were updated from the city's 2018 zoning map (Department of Public Works)."
+  ]
+}

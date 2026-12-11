@@ -1,0 +1,844 @@
+{
+  "title": "Burton Demographics",
+  "subtitle": "U.S. Census ACS 2024 5-year estimates",
+  "stats": [
+    {
+      "label": "Population",
+      "value": "29,500",
+      "spark": [
+        {
+          "x": "2000",
+          "y": 30308
+        },
+        {
+          "x": "2010",
+          "y": 29999
+        },
+        {
+          "x": "2020",
+          "y": 29715
+        },
+        {
+          "x": "2024 (est.)",
+          "y": 29500
+        }
+      ]
+    },
+    {
+      "label": "Median age",
+      "value": "43.7",
+      "benchmarks": [
+        {
+          "name": "Genesee Co.",
+          "value": "40.6"
+        },
+        {
+          "name": "Michigan",
+          "value": "40.2"
+        }
+      ]
+    },
+    {
+      "label": "Households",
+      "value": "12,432"
+    },
+    {
+      "label": "Median household income",
+      "value": "$60,052",
+      "benchmarks": [
+        {
+          "name": "Genesee Co.",
+          "value": "$62,281"
+        },
+        {
+          "name": "Michigan",
+          "value": "$72,875"
+        }
+      ]
+    },
+    {
+      "label": "Median home value",
+      "value": "$141,600",
+      "benchmarks": [
+        {
+          "name": "Genesee Co.",
+          "value": "$182,400"
+        },
+        {
+          "name": "Michigan",
+          "value": "$231,600"
+        }
+      ]
+    },
+    {
+      "label": "Owner-occupied homes",
+      "value": "76%",
+      "benchmarks": [
+        {
+          "name": "Genesee Co.",
+          "value": "71%"
+        },
+        {
+          "name": "Michigan",
+          "value": "73%"
+        }
+      ]
+    },
+    {
+      "label": "Unemployment rate",
+      "value": "7%",
+      "hint": "civilian labor force",
+      "benchmarks": [
+        {
+          "name": "Genesee Co.",
+          "value": "8%"
+        },
+        {
+          "name": "Michigan",
+          "value": "6%"
+        }
+      ]
+    },
+    {
+      "label": "Below poverty line",
+      "value": "16%",
+      "benchmarks": [
+        {
+          "name": "Genesee Co.",
+          "value": "16%"
+        },
+        {
+          "name": "Michigan",
+          "value": "13%"
+        }
+      ]
+    },
+    {
+      "label": "Veterans",
+      "value": "7%",
+      "hint": "of adults 18+"
+    }
+  ],
+  "charts": [
+    {
+      "type": "donut",
+      "title": "Housing tenure",
+      "series": [
+        {
+          "label": "Owner-occupied",
+          "value": 9467
+        },
+        {
+          "label": "Renter-occupied",
+          "value": 2965
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Age distribution",
+      "series": [
+        {
+          "label": "Under 18",
+          "value": 5821
+        },
+        {
+          "label": "18-34",
+          "value": 6607
+        },
+        {
+          "label": "35-54",
+          "value": 7226
+        },
+        {
+          "label": "55-64",
+          "value": 4012
+        },
+        {
+          "label": "65+",
+          "value": 5834
+        }
+      ]
+    },
+    {
+      "type": "donut",
+      "title": "Race & ethnicity",
+      "series": [
+        {
+          "label": "White",
+          "value": 22635
+        },
+        {
+          "label": "Black or African American",
+          "value": 3128
+        },
+        {
+          "label": "Hispanic or Latino",
+          "value": 1166
+        },
+        {
+          "label": "Two or more races",
+          "value": 2170
+        },
+        {
+          "label": "Asian",
+          "value": 94
+        },
+        {
+          "label": "Other",
+          "value": 307
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Households by income",
+      "series": [
+        {
+          "label": "< $25k",
+          "value": 2308
+        },
+        {
+          "label": "$25-50k",
+          "value": 3045
+        },
+        {
+          "label": "$50-75k",
+          "value": 2286
+        },
+        {
+          "label": "$75-100k",
+          "value": 1513
+        },
+        {
+          "label": "$100k+",
+          "value": 3280
+        }
+      ]
+    },
+    {
+      "type": "donut",
+      "title": "How residents get to work",
+      "series": [
+        {
+          "label": "Drove alone",
+          "value": 10357
+        },
+        {
+          "label": "Carpooled",
+          "value": 1769
+        },
+        {
+          "label": "Public transit",
+          "value": 73
+        },
+        {
+          "label": "Walked / bicycled",
+          "value": 72
+        },
+        {
+          "label": "Worked from home",
+          "value": 878
+        },
+        {
+          "label": "Other",
+          "value": 123
+        }
+      ]
+    },
+    {
+      "type": "trend",
+      "title": "Population",
+      "points": [
+        {
+          "x": "2000",
+          "y": 30308
+        },
+        {
+          "x": "2010",
+          "y": 29999
+        },
+        {
+          "x": "2020",
+          "y": 29715
+        },
+        {
+          "x": "2024 (est.)",
+          "y": 29500
+        }
+      ]
+    },
+    {
+      "type": "trend",
+      "title": "Homeownership rate",
+      "unit": "%",
+      "points": [
+        {
+          "x": "2000",
+          "y": 80.8
+        },
+        {
+          "x": "2010",
+          "y": 74.7
+        },
+        {
+          "x": "2020",
+          "y": 71.7
+        }
+      ]
+    },
+    {
+      "type": "trend",
+      "title": "Race & ethnicity over time",
+      "unit": "%",
+      "lines": [
+        {
+          "label": "White",
+          "points": [
+            {
+              "x": "2000",
+              "y": 90.9
+            },
+            {
+              "x": "2010",
+              "y": 86.2
+            },
+            {
+              "x": "2020",
+              "y": 78.5
+            },
+            {
+              "x": "2024 (est.)",
+              "y": 76.7
+            }
+          ]
+        },
+        {
+          "label": "Black or African American",
+          "points": [
+            {
+              "x": "2000",
+              "y": 3.5
+            },
+            {
+              "x": "2010",
+              "y": 7.2
+            },
+            {
+              "x": "2020",
+              "y": 9.7
+            },
+            {
+              "x": "2024 (est.)",
+              "y": 10.6
+            }
+          ]
+        },
+        {
+          "label": "Hispanic or Latino",
+          "points": [
+            {
+              "x": "2000",
+              "y": 2.3
+            },
+            {
+              "x": "2010",
+              "y": 3.1
+            },
+            {
+              "x": "2020",
+              "y": 5.0
+            },
+            {
+              "x": "2024 (est.)",
+              "y": 4.0
+            }
+          ]
+        },
+        {
+          "label": "Two or more races",
+          "points": [
+            {
+              "x": "2000",
+              "y": 1.8
+            },
+            {
+              "x": "2010",
+              "y": 2.2
+            },
+            {
+              "x": "2020",
+              "y": 5.5
+            },
+            {
+              "x": "2024 (est.)",
+              "y": 7.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "trend",
+      "title": "Median household income ($)",
+      "unit": "$",
+      "points": [
+        {
+          "x": "2013",
+          "y": 43983
+        },
+        {
+          "x": "2018",
+          "y": 44878
+        },
+        {
+          "x": "2023",
+          "y": 57767
+        }
+      ]
+    },
+    {
+      "type": "trend",
+      "title": "Residents below the poverty line (%)",
+      "unit": "%",
+      "points": [
+        {
+          "x": "2013",
+          "y": 20
+        },
+        {
+          "x": "2018",
+          "y": 20
+        },
+        {
+          "x": "2023",
+          "y": 17
+        }
+      ]
+    },
+    {
+      "type": "trend",
+      "title": "Residents who work from home (%)",
+      "unit": "%",
+      "points": [
+        {
+          "x": "2013",
+          "y": 2
+        },
+        {
+          "x": "2018",
+          "y": 2
+        },
+        {
+          "x": "2023",
+          "y": 7
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "How Burton compares (2024)",
+      "rows": [
+        {
+          "label": "Median household income",
+          "unit": "$",
+          "values": [
+            {
+              "name": "Burton",
+              "value": 60052
+            },
+            {
+              "name": "Genesee County",
+              "value": 62281
+            },
+            {
+              "name": "Michigan",
+              "value": 72875
+            }
+          ],
+          "cities": [
+            {
+              "name": "Flushing",
+              "value": 80025
+            },
+            {
+              "name": "Fenton",
+              "value": 80000
+            },
+            {
+              "name": "Linden",
+              "value": 79464
+            },
+            {
+              "name": "Swartz Creek",
+              "value": 71571
+            },
+            {
+              "name": "Grand Blanc",
+              "value": 68052
+            },
+            {
+              "name": "Burton",
+              "value": 60052
+            },
+            {
+              "name": "Clio",
+              "value": 52500
+            },
+            {
+              "name": "Davison",
+              "value": 48814
+            },
+            {
+              "name": "Mount Morris",
+              "value": 48794
+            },
+            {
+              "name": "Montrose",
+              "value": 44151
+            },
+            {
+              "name": "Flint",
+              "value": 37646
+            }
+          ]
+        },
+        {
+          "label": "Median home value",
+          "unit": "$",
+          "values": [
+            {
+              "name": "Burton",
+              "value": 141600
+            },
+            {
+              "name": "Genesee County",
+              "value": 182400
+            },
+            {
+              "name": "Michigan",
+              "value": 231600
+            }
+          ],
+          "cities": [
+            {
+              "name": "Linden",
+              "value": 239700
+            },
+            {
+              "name": "Fenton",
+              "value": 235900
+            },
+            {
+              "name": "Grand Blanc",
+              "value": 235500
+            },
+            {
+              "name": "Flushing",
+              "value": 204500
+            },
+            {
+              "name": "Davison",
+              "value": 181200
+            },
+            {
+              "name": "Swartz Creek",
+              "value": 174200
+            },
+            {
+              "name": "Burton",
+              "value": 141600
+            },
+            {
+              "name": "Clio",
+              "value": 138200
+            },
+            {
+              "name": "Montrose",
+              "value": 113300
+            },
+            {
+              "name": "Mount Morris",
+              "value": 86600
+            },
+            {
+              "name": "Flint",
+              "value": 53500
+            }
+          ]
+        },
+        {
+          "label": "Owner-occupied homes",
+          "unit": "%",
+          "values": [
+            {
+              "name": "Burton",
+              "value": 76
+            },
+            {
+              "name": "Genesee County",
+              "value": 71
+            },
+            {
+              "name": "Michigan",
+              "value": 73
+            }
+          ],
+          "cities": [
+            {
+              "name": "Linden",
+              "value": 91
+            },
+            {
+              "name": "Flushing",
+              "value": 78
+            },
+            {
+              "name": "Burton",
+              "value": 76
+            },
+            {
+              "name": "Swartz Creek",
+              "value": 70
+            },
+            {
+              "name": "Fenton",
+              "value": 63
+            },
+            {
+              "name": "Grand Blanc",
+              "value": 60
+            },
+            {
+              "name": "Montrose",
+              "value": 58
+            },
+            {
+              "name": "Mount Morris",
+              "value": 56
+            },
+            {
+              "name": "Clio",
+              "value": 55
+            },
+            {
+              "name": "Flint",
+              "value": 54
+            },
+            {
+              "name": "Davison",
+              "value": 48
+            }
+          ]
+        },
+        {
+          "label": "Below poverty line",
+          "unit": "%",
+          "values": [
+            {
+              "name": "Burton",
+              "value": 16
+            },
+            {
+              "name": "Genesee County",
+              "value": 16
+            },
+            {
+              "name": "Michigan",
+              "value": 13
+            }
+          ],
+          "cities": [
+            {
+              "name": "Flint",
+              "value": 34
+            },
+            {
+              "name": "Montrose",
+              "value": 29
+            },
+            {
+              "name": "Mount Morris",
+              "value": 23
+            },
+            {
+              "name": "Clio",
+              "value": 20
+            },
+            {
+              "name": "Burton",
+              "value": 16
+            },
+            {
+              "name": "Davison",
+              "value": 16
+            },
+            {
+              "name": "Swartz Creek",
+              "value": 11
+            },
+            {
+              "name": "Grand Blanc",
+              "value": 9
+            },
+            {
+              "name": "Fenton",
+              "value": 7
+            },
+            {
+              "name": "Flushing",
+              "value": 7
+            },
+            {
+              "name": "Linden",
+              "value": 4
+            }
+          ]
+        },
+        {
+          "label": "Unemployment rate",
+          "unit": "%",
+          "values": [
+            {
+              "name": "Burton",
+              "value": 7
+            },
+            {
+              "name": "Genesee County",
+              "value": 8
+            },
+            {
+              "name": "Michigan",
+              "value": 6
+            }
+          ],
+          "cities": [
+            {
+              "name": "Flint",
+              "value": 15
+            },
+            {
+              "name": "Davison",
+              "value": 10
+            },
+            {
+              "name": "Linden",
+              "value": 10
+            },
+            {
+              "name": "Fenton",
+              "value": 9
+            },
+            {
+              "name": "Mount Morris",
+              "value": 8
+            },
+            {
+              "name": "Burton",
+              "value": 7
+            },
+            {
+              "name": "Flushing",
+              "value": 7
+            },
+            {
+              "name": "Clio",
+              "value": 4
+            },
+            {
+              "name": "Grand Blanc",
+              "value": 3
+            },
+            {
+              "name": "Montrose",
+              "value": 3
+            },
+            {
+              "name": "Swartz Creek",
+              "value": 1
+            }
+          ]
+        },
+        {
+          "label": "Median age",
+          "unit": "",
+          "values": [
+            {
+              "name": "Burton",
+              "value": 43.7
+            },
+            {
+              "name": "Genesee County",
+              "value": 40.6
+            },
+            {
+              "name": "Michigan",
+              "value": 40.2
+            }
+          ],
+          "cities": [
+            {
+              "name": "Clio",
+              "value": 47.9
+            },
+            {
+              "name": "Swartz Creek",
+              "value": 46.2
+            },
+            {
+              "name": "Burton",
+              "value": 43.7
+            },
+            {
+              "name": "Davison",
+              "value": 42.2
+            },
+            {
+              "name": "Flushing",
+              "value": 39.6
+            },
+            {
+              "name": "Grand Blanc",
+              "value": 39.3
+            },
+            {
+              "name": "Fenton",
+              "value": 38.8
+            },
+            {
+              "name": "Linden",
+              "value": 37.7
+            },
+            {
+              "name": "Flint",
+              "value": 36.9
+            },
+            {
+              "name": "Mount Morris",
+              "value": 33.0
+            },
+            {
+              "name": "Montrose",
+              "value": 31.1
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "source": "U.S. Census Bureau, American Community Survey 2024 5-year estimates; Decennial Census (2010, 2020) for the population trend",
+  "links": [
+    {
+      "text": "Census QuickFacts: Burton city, MI",
+      "href": "https://www.census.gov/quickfacts/burtoncitymichigan"
+    }
+  ],
+  "notes": [
+    "Race & ethnicity follows the Census Bureau's standard categories: Hispanic or Latino includes residents of any race; every other group counts non-Hispanic residents of that race alone.",
+    "Population trend: the 2000-2020 points are decennial census counts; the most recent figure is an ACS 5-year estimate, so it is not directly comparable to them.",
+    "Homeownership rate is the owner-occupied share of occupied homes from the 2000, 2010, and 2020 decennial censuses (directly comparable counts).",
+    "Race & ethnicity over time: the 2000-2020 points are decennial census counts; the most recent point is an ACS 5-year estimate. Each line is that group's share of the total population.",
+    "Trend lines use ACS 5-year estimates spaced about four years apart; each point is a smoothed 5-year average, and dollar figures are not inflation-adjusted.",
+    "This product uses the Census Bureau Data API but is not endorsed or certified by the Census Bureau."
+  ]
+}

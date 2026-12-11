@@ -1,0 +1,22 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">Explore Burton</string>
+    <string name="title_activity_main">Explore Burton</string>
+    <string name="package_name">gov.burtonmi.explore</string>
+    <string name="custom_url_scheme">gov.burtonmi.explore</string>
+
+    <!-- Launcher long-press shortcuts (#56). -->
+    <string name="shortcut_nearme_short">Near me</string>
+    <string name="shortcut_nearme_long">Find places near me</string>
+    <string name="shortcut_dashboards_short">Dashboards</string>
+    <string name="shortcut_dashboards_long">Community dashboards</string>
+    <string name="shortcut_guide_short">Resident Guide</string>
+    <string name="shortcut_guide_long">Open the Resident Guide</string>
+
+    <!-- Home-screen widget (#65). -->
+    <string name="widget_title">Explore Burton</string>
+    <string name="widget_loading">Loading…</string>
+    <string name="widget_description">City alerts and the next council meeting.</string>
+    <string name="widget_refresh">Refresh</string>
+    <string name="widget_updating">Updating…</string>
+</resources>

@@ -1,0 +1,649 @@
+{
+  "title": "Building Permits",
+  "subtitle": "Permits for construction, repairs and demolition, 1999–2025, from City permit records",
+  "lastUpdated": "2026-10",
+  "stats": [
+    {
+      "label": "Permits issued last year",
+      "value": "778",
+      "hint": "2025, all types: homes, roofs, fences, sheds, commercial work and demolitions"
+    },
+    {
+      "label": "New homes permitted last year",
+      "value": "42",
+      "hint": "2025: single-family, site-built and modular homes"
+    },
+    {
+      "label": "Home-improvement permits last year",
+      "value": "618",
+      "hint": "2025: repairs, additions, roofing, siding, decks, pools, sheds and fences"
+    },
+    {
+      "label": "Demolition permits last year",
+      "value": "22",
+      "hint": "2025: buildings taken down"
+    },
+    {
+      "label": "Typical time to finish a project",
+      "value": "83 days",
+      "hint": "median from permit to final inspection for home improvements; new homes take about 11 months (permits issued since 2019 that have a recorded final inspection)"
+    },
+    {
+      "label": "Stated construction value last year",
+      "value": "$34.7M",
+      "hint": "2025: what applicants declared for new homes, home improvements, commercial, demolitions permits; an estimate by the applicant, not a measured cost"
+    },
+    {
+      "label": "Permits so far this year",
+      "value": "580",
+      "hint": "2026, through 2026-09-28; 54 new homes. A partial year, not comparable to full years."
+    },
+    {
+      "label": "Inspections completed last year",
+      "value": "1,424",
+      "hint": "2025: inspections on building and site permits; code-enforcement inspections are not counted"
+    },
+    {
+      "label": "Inspections passed last year",
+      "value": "85%",
+      "hint": "2025: approved share of the 1,401 inspections that were judged (approved, disapproved or partially approved); final inspections 90%"
+    },
+    {
+      "label": "Projects finished within a year",
+      "value": "74%",
+      "hint": "building permits issued in 2024 that reached a final inspection within 12 months; site permits for roofs, fences and sheds are not included"
+    },
+    {
+      "label": "Inspections per building permit",
+      "value": "2.3",
+      "hint": "completed inspections through the extraction date per building permit issued in 2025"
+    }
+  ],
+  "charts": [
+    {
+      "type": "trend",
+      "title": "Permits issued per year since 1999",
+      "points": [
+        {
+          "x": "1999",
+          "y": 818
+        },
+        {
+          "x": "2000",
+          "y": 1260
+        },
+        {
+          "x": "2001",
+          "y": 1760
+        },
+        {
+          "x": "2002",
+          "y": 1488
+        },
+        {
+          "x": "2003",
+          "y": 1451
+        },
+        {
+          "x": "2004",
+          "y": 1538
+        },
+        {
+          "x": "2005",
+          "y": 1457
+        },
+        {
+          "x": "2006",
+          "y": 688
+        },
+        {
+          "x": "2007",
+          "y": 564
+        },
+        {
+          "x": "2008",
+          "y": 440
+        },
+        {
+          "x": "2009",
+          "y": 514
+        },
+        {
+          "x": "2010",
+          "y": 421
+        },
+        {
+          "x": "2011",
+          "y": 414
+        },
+        {
+          "x": "2012",
+          "y": 508
+        },
+        {
+          "x": "2013",
+          "y": 499
+        },
+        {
+          "x": "2014",
+          "y": 457
+        },
+        {
+          "x": "2015",
+          "y": 595
+        },
+        {
+          "x": "2016",
+          "y": 620
+        },
+        {
+          "x": "2017",
+          "y": 632
+        },
+        {
+          "x": "2018",
+          "y": 659
+        },
+        {
+          "x": "2019",
+          "y": 665
+        },
+        {
+          "x": "2020",
+          "y": 543
+        },
+        {
+          "x": "2021",
+          "y": 633
+        },
+        {
+          "x": "2022",
+          "y": 581
+        },
+        {
+          "x": "2023",
+          "y": 1041
+        },
+        {
+          "x": "2024",
+          "y": 958
+        },
+        {
+          "x": "2025",
+          "y": 778
+        }
+      ]
+    },
+    {
+      "type": "trend",
+      "title": "Permits by type, per year since 2015",
+      "lines": [
+        {
+          "label": "Home improvements",
+          "points": [
+            {
+              "x": "2015",
+              "y": 404
+            },
+            {
+              "x": "2016",
+              "y": 422
+            },
+            {
+              "x": "2017",
+              "y": 409
+            },
+            {
+              "x": "2018",
+              "y": 480
+            },
+            {
+              "x": "2019",
+              "y": 523
+            },
+            {
+              "x": "2020",
+              "y": 378
+            },
+            {
+              "x": "2021",
+              "y": 436
+            },
+            {
+              "x": "2022",
+              "y": 458
+            },
+            {
+              "x": "2023",
+              "y": 934
+            },
+            {
+              "x": "2024",
+              "y": 813
+            },
+            {
+              "x": "2025",
+              "y": 618
+            }
+          ]
+        },
+        {
+          "label": "Commercial",
+          "points": [
+            {
+              "x": "2015",
+              "y": 80
+            },
+            {
+              "x": "2016",
+              "y": 62
+            },
+            {
+              "x": "2017",
+              "y": 69
+            },
+            {
+              "x": "2018",
+              "y": 62
+            },
+            {
+              "x": "2019",
+              "y": 64
+            },
+            {
+              "x": "2020",
+              "y": 69
+            },
+            {
+              "x": "2021",
+              "y": 68
+            },
+            {
+              "x": "2022",
+              "y": 63
+            },
+            {
+              "x": "2023",
+              "y": 51
+            },
+            {
+              "x": "2024",
+              "y": 72
+            },
+            {
+              "x": "2025",
+              "y": 90
+            }
+          ]
+        },
+        {
+          "label": "New homes",
+          "points": [
+            {
+              "x": "2015",
+              "y": 79
+            },
+            {
+              "x": "2016",
+              "y": 69
+            },
+            {
+              "x": "2017",
+              "y": 114
+            },
+            {
+              "x": "2018",
+              "y": 66
+            },
+            {
+              "x": "2019",
+              "y": 40
+            },
+            {
+              "x": "2020",
+              "y": 77
+            },
+            {
+              "x": "2021",
+              "y": 90
+            },
+            {
+              "x": "2022",
+              "y": 32
+            },
+            {
+              "x": "2023",
+              "y": 22
+            },
+            {
+              "x": "2024",
+              "y": 31
+            },
+            {
+              "x": "2025",
+              "y": 42
+            }
+          ]
+        },
+        {
+          "label": "Demolitions",
+          "points": [
+            {
+              "x": "2015",
+              "y": 21
+            },
+            {
+              "x": "2016",
+              "y": 55
+            },
+            {
+              "x": "2017",
+              "y": 26
+            },
+            {
+              "x": "2018",
+              "y": 41
+            },
+            {
+              "x": "2019",
+              "y": 29
+            },
+            {
+              "x": "2020",
+              "y": 12
+            },
+            {
+              "x": "2021",
+              "y": 30
+            },
+            {
+              "x": "2022",
+              "y": 18
+            },
+            {
+              "x": "2023",
+              "y": 26
+            },
+            {
+              "x": "2024",
+              "y": 25
+            },
+            {
+              "x": "2025",
+              "y": 22
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Permits by type, last full year",
+      "series": [
+        {
+          "label": "New homes",
+          "value": 42
+        },
+        {
+          "label": "Home improvements",
+          "value": 618
+        },
+        {
+          "label": "Commercial",
+          "value": 90
+        },
+        {
+          "label": "Demolitions",
+          "value": 22
+        },
+        {
+          "label": "Other",
+          "value": 6
+        }
+      ]
+    },
+    {
+      "type": "trend",
+      "title": "New-home permits per year since 2015",
+      "points": [
+        {
+          "x": "2015",
+          "y": 79
+        },
+        {
+          "x": "2016",
+          "y": 69
+        },
+        {
+          "x": "2017",
+          "y": 114
+        },
+        {
+          "x": "2018",
+          "y": 66
+        },
+        {
+          "x": "2019",
+          "y": 40
+        },
+        {
+          "x": "2020",
+          "y": 77
+        },
+        {
+          "x": "2021",
+          "y": 90
+        },
+        {
+          "x": "2022",
+          "y": 32
+        },
+        {
+          "x": "2023",
+          "y": 22
+        },
+        {
+          "x": "2024",
+          "y": 31
+        },
+        {
+          "x": "2025",
+          "y": 42
+        }
+      ]
+    },
+    {
+      "type": "trend",
+      "title": "Inspection results per year since 2019",
+      "lines": [
+        {
+          "label": "Approved",
+          "points": [
+            {
+              "x": "2019",
+              "y": 984
+            },
+            {
+              "x": "2020",
+              "y": 1066
+            },
+            {
+              "x": "2021",
+              "y": 1062
+            },
+            {
+              "x": "2022",
+              "y": 1004
+            },
+            {
+              "x": "2023",
+              "y": 1125
+            },
+            {
+              "x": "2024",
+              "y": 1425
+            },
+            {
+              "x": "2025",
+              "y": 1187
+            }
+          ]
+        },
+        {
+          "label": "Disapproved",
+          "points": [
+            {
+              "x": "2019",
+              "y": 122
+            },
+            {
+              "x": "2020",
+              "y": 116
+            },
+            {
+              "x": "2021",
+              "y": 159
+            },
+            {
+              "x": "2022",
+              "y": 162
+            },
+            {
+              "x": "2023",
+              "y": 174
+            },
+            {
+              "x": "2024",
+              "y": 185
+            },
+            {
+              "x": "2025",
+              "y": 151
+            }
+          ]
+        },
+        {
+          "label": "Partially approved",
+          "points": [
+            {
+              "x": "2019",
+              "y": 33
+            },
+            {
+              "x": "2020",
+              "y": 64
+            },
+            {
+              "x": "2021",
+              "y": 91
+            },
+            {
+              "x": "2022",
+              "y": 82
+            },
+            {
+              "x": "2023",
+              "y": 79
+            },
+            {
+              "x": "2024",
+              "y": 76
+            },
+            {
+              "x": "2025",
+              "y": 63
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "trend",
+      "title": "Building permits finished within a year of issue, 2019 to 2024",
+      "unit": "%",
+      "points": [
+        {
+          "x": "2019",
+          "y": 67.0
+        },
+        {
+          "x": "2020",
+          "y": 63.7
+        },
+        {
+          "x": "2021",
+          "y": 52.3
+        },
+        {
+          "x": "2022",
+          "y": 68.3
+        },
+        {
+          "x": "2023",
+          "y": 77.9
+        },
+        {
+          "x": "2024",
+          "y": 73.6
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "Inspections completed by type, 2025",
+      "series": [
+        {
+          "label": "Final",
+          "value": 772
+        },
+        {
+          "label": "Framing",
+          "value": 200
+        },
+        {
+          "label": "Footing",
+          "value": 128
+        },
+        {
+          "label": "Insulation",
+          "value": 72
+        },
+        {
+          "label": "Status",
+          "value": 49
+        },
+        {
+          "label": "Backfill",
+          "value": 35
+        },
+        {
+          "label": "Visqueen",
+          "value": 31
+        }
+      ]
+    }
+  ],
+  "source": "City of Burton Building Department permit records, as recorded by the City Assessor (BS&A). Aggregates extracted 2026-10-07.",
+  "links": [
+    {
+      "text": "Search City building-department records (BS&A Online)",
+      "href": "https://bsaonline.com/?uid=209"
+    },
+    {
+      "text": "Housing in Burton",
+      "href": "#housing"
+    },
+    {
+      "text": "Zoning",
+      "href": "#zoning"
+    }
+  ],
+  "notes": [
+    "These are permits issued by the City's Building Department and recorded by the City Assessor. A permit is permission to do work, not proof the work was finished; the completion time counts only permits with a recorded final inspection.",
+    "Site permits are counted too: roofing, siding, fences, sheds, decks and pools make up most of the home-improvement total, so a busy year is not always a year of large projects.",
+    "Declared value is what the applicant states on the application and is often left blank. It is shown only where nearly every permit carries one, and it is an estimate, not a measured cost.",
+    "The current year is partial and is left out of the yearly charts. Only counts and totals are published here, never owners, contractors or permit numbers; the map's \"New homes permitted\" overlay shows the address and year of new-home permits only. Years before 1999 are not shown because the records are incomplete.",
+    "Inspection and completion figures come from the Building Department's own permit system. An inspection is counted when it is completed; a project counts as finished when its permit reaches a final inspection within twelve months of issue.",
+    "Time from application to issue is not shown because the department records the application date when the permit is issued, so it measures nothing."
+  ]
+}

@@ -1,0 +1,691 @@
+{
+  "title": "City Finances",
+  "subtitle": "FY 2026-2027 adopted budget + audited financial history",
+  "summary": {
+    "heading": "What this means for you",
+    "body": [
+      "Property taxes cover only about 39% of the city's day-to-day (governmental) budget. The rest comes from state road funding (the Act 51 gas and weight tax), state-shared revenue, special assessments, fees, and grants. A big share of what runs the city is paid by the state and by users of specific services, not by local property taxes.",
+      "Water and sewer service is separate: it is an enterprise paid for by usage bills, not taxes, so it is not part of these figures. (See the Property Taxes dashboard for how a tax bill splits among the city, county, and schools, and Financial Health for debt and pensions.)"
+    ]
+  },
+  "explainer": {
+    "title": "How city budgeting works",
+    "intro": "A quick, plain-language guide to the terms behind these numbers.",
+    "items": [
+      {
+        "term": "What is a \"fund\"?",
+        "body": "The city keeps its money in separate \"funds\", like labeled envelopes, so each dollar is spent only on what it's meant for. Money raised for roads, police, or seniors is tracked separately to prove it was used as promised."
+      },
+      {
+        "term": "The General Fund",
+        "body": "The General Fund is the city's main, most-flexible account: the money not tied to a specific purpose, used for general services. It's usually the most closely watched fund."
+      },
+      {
+        "term": "Types of funds",
+        "body": "Burton has governmental funds (General, streets, police, fire, parks and more) and enterprise funds that run like a business and pay their own way: water and sewer, funded by usage bills rather than taxes."
+      },
+      {
+        "term": "What is \"fund balance\"?",
+        "body": "Fund balance is the city's savings in a fund, what it owns minus what it owes. It's the cushion for emergencies, big purchases, and steady cash flow, and much of it is restricted by law to a specific use."
+      },
+      {
+        "term": "How much savings is healthy?",
+        "body": "There's no single right number, but most governments aim to keep 10-20% of a year's spending in reserve. The GFOA suggests at least about 17%; Michigan's fiscal-stress test uses 13% as a floor."
+      },
+      {
+        "term": "What \"balanced budget\" really means",
+        "body": "It means the city plans to end the year with a positive fund balance, not that spending must exactly equal revenue. In some years it's appropriate to spend down savings for a planned project."
+      },
+      {
+        "term": "Appropriations (the spending limit)",
+        "body": "When the budget is adopted, the city sets \"appropriations\", the legal maximum each department may spend. It's a ceiling, not a forecast, and by state law the city can't spend money it hasn't appropriated."
+      }
+    ],
+    "source": "Adapted from \"Funds, Fund Balance, and Budgeting Concepts,\" a presentation to the City of Burton by Plante Moran (Pam Hill, CPA; Steven Pochini, CPA)."
+  },
+  "stats": [
+    {
+      "label": "Total budget",
+      "value": "$63.7M",
+      "hint": "all funds, FY2026-27 adopted, City General Ledger"
+    },
+    {
+      "label": "General Fund budget",
+      "value": "$10.0M",
+      "hint": "FY2026-27 adopted; includes $3.0M in transfers to other funds"
+    },
+    {
+      "label": "Taxable value",
+      "value": "$895.5M",
+      "hint": "2026 assessment roll, City Assessor (BS&A)"
+    },
+    {
+      "label": "Full-time staff",
+      "value": "102",
+      "hint": "FY2026-27"
+    },
+    {
+      "label": "General Fund result, FY2025-26",
+      "value": "-$2.1M",
+      "hint": "actual revenue $8.7M minus spending $10.8M; a negative figure was covered from reserves"
+    },
+    {
+      "label": "General Fund spending so far",
+      "value": "11% of plan",
+      "hint": "FY2026-27 through September 2026; 25% of the year elapsed; revenue $4.0M received so far"
+    },
+    {
+      "label": "City vendor invoice amounts last fiscal year",
+      "value": "$30.1M",
+      "hint": "FY2026, July 2025 to June 2026: 543 payees through Accounts Payable, by invoice date rather than payment date; void invoices, tax pass-through amounts and payroll are excluded"
+    },
+    {
+      "label": "Tax pass-through invoices",
+      "value": "$29.4M",
+      "hint": "FY2026: invoice amounts for property taxes collected for schools, Genesee County and the State; by invoice date, not payment date; not City spending"
+    },
+    {
+      "label": "Largest spending category",
+      "value": "Street and road projects",
+      "hint": "FY2026: $5.5M, 18% of City vendor invoice amounts"
+    },
+    {
+      "label": "Ten largest payees' share",
+      "value": "65%",
+      "hint": "share of FY2026 City vendor invoice amounts; no payee is named on this site"
+    },
+    {
+      "label": "General Fund revenues",
+      "value": "$8.9M",
+      "hint": "audited FY2025"
+    },
+    {
+      "label": "General Fund expenditures",
+      "value": "$8.7M",
+      "hint": "audited FY2025"
+    },
+    {
+      "label": "Long-term debt",
+      "value": "$29.3M",
+      "hint": "audited FY2025"
+    },
+    {
+      "label": "General Fund reserve",
+      "value": "53%",
+      "hint": "reserves vs. revenues; ranks 125 of 261 MI cities (higher is better)"
+    }
+  ],
+  "charts": [
+    {
+      "type": "bars",
+      "title": "Revenue by source, governmental funds, FY2026 ($M, City ledger)",
+      "unit": "$M",
+      "series": [
+        {
+          "label": "Property taxes",
+          "value": 11.89
+        },
+        {
+          "label": "State shared revenue and grants",
+          "value": 9.56
+        },
+        {
+          "label": "Federal grants",
+          "value": 0.45
+        },
+        {
+          "label": "Charges for services",
+          "value": 0.73
+        },
+        {
+          "label": "Licenses, permits and franchise fees",
+          "value": 2.64
+        },
+        {
+          "label": "Interest",
+          "value": 1.77
+        },
+        {
+          "label": "Other",
+          "value": 2.27
+        },
+        {
+          "label": "Transfers in",
+          "value": 4.88
+        },
+        {
+          "label": "Fines",
+          "value": 0.0
+        },
+        {
+          "label": "Local contributions",
+          "value": 0.36
+        },
+        {
+          "label": "Unclassified",
+          "value": 0.0
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "FY2026-27 adopted budget by fund (all funds)",
+      "unit": "%",
+      "series": [
+        {
+          "label": "Major Streets",
+          "value": 20.5
+        },
+        {
+          "label": "Police Fund",
+          "value": 16.2
+        },
+        {
+          "label": "General Fund",
+          "value": 15.6
+        },
+        {
+          "label": "Water Department",
+          "value": 12.4
+        },
+        {
+          "label": "Sewer Fund",
+          "value": 12.0
+        },
+        {
+          "label": "Local Streets",
+          "value": 6.2
+        },
+        {
+          "label": "Burton Self Insurance Fund",
+          "value": 3.8
+        },
+        {
+          "label": "Fire Department",
+          "value": 3.5
+        },
+        {
+          "label": "Rubbish Collection & Disposal",
+          "value": 3.4
+        },
+        {
+          "label": "Motor Pool",
+          "value": 2.3
+        },
+        {
+          "label": "Information Technology Fund",
+          "value": 1.2
+        },
+        {
+          "label": "Senior Citizens Center Fund",
+          "value": 1.0
+        },
+        {
+          "label": "All other funds",
+          "value": 2.0
+        }
+      ]
+    },
+    {
+      "type": "donut",
+      "title": "General Fund spending mix, FY2026-27 (plan)",
+      "unit": "%",
+      "series": [
+        {
+          "label": "City Hall",
+          "value": 16.9
+        },
+        {
+          "label": "Transfer to Motor Pool",
+          "value": 10.0
+        },
+        {
+          "label": "Council",
+          "value": 9.8
+        },
+        {
+          "label": "Parks & Recreation",
+          "value": 8.9
+        },
+        {
+          "label": "Transfer to Fire Department Fund",
+          "value": 8.0
+        },
+        {
+          "label": "Public Service",
+          "value": 7.0
+        },
+        {
+          "label": "Assessor",
+          "value": 6.4
+        },
+        {
+          "label": "Election",
+          "value": 5.8
+        },
+        {
+          "label": "Mayor",
+          "value": 5.0
+        },
+        {
+          "label": "Transfer to Police Fund",
+          "value": 5.0
+        },
+        {
+          "label": "Other departments and transfers",
+          "value": 17.0
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "General Fund, FY2025-26: budget vs actual ($M)",
+      "rows": [
+        {
+          "label": "Revenue",
+          "unit": "$M",
+          "values": [
+            {
+              "name": "Budget",
+              "value": 8.81
+            },
+            {
+              "name": "Actual",
+              "value": 8.68
+            }
+          ]
+        },
+        {
+          "label": "Spending",
+          "unit": "$M",
+          "values": [
+            {
+              "name": "Budget",
+              "value": 11.89
+            },
+            {
+              "name": "Actual",
+              "value": 10.78
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "compare",
+      "title": "Spending by fund, FY2025-26: budget vs actual ($M)",
+      "rows": [
+        {
+          "label": "Major Streets",
+          "unit": "$M",
+          "values": [
+            {
+              "name": "Budget",
+              "value": 12.92
+            },
+            {
+              "name": "Actual",
+              "value": 6.4
+            }
+          ]
+        },
+        {
+          "label": "General Fund",
+          "unit": "$M",
+          "values": [
+            {
+              "name": "Budget",
+              "value": 11.89
+            },
+            {
+              "name": "Actual",
+              "value": 10.78
+            }
+          ]
+        },
+        {
+          "label": "Police Fund",
+          "unit": "$M",
+          "values": [
+            {
+              "name": "Budget",
+              "value": 9.61
+            },
+            {
+              "name": "Actual",
+              "value": 8.56
+            }
+          ]
+        },
+        {
+          "label": "Water Department",
+          "unit": "$M",
+          "values": [
+            {
+              "name": "Budget",
+              "value": 7.64
+            },
+            {
+              "name": "Actual",
+              "value": 6.72
+            }
+          ]
+        },
+        {
+          "label": "Sewer Fund",
+          "unit": "$M",
+          "values": [
+            {
+              "name": "Budget",
+              "value": 7.59
+            },
+            {
+              "name": "Actual",
+              "value": 6.47
+            }
+          ]
+        },
+        {
+          "label": "Local Streets",
+          "unit": "$M",
+          "values": [
+            {
+              "name": "Budget",
+              "value": 3.68
+            },
+            {
+              "name": "Actual",
+              "value": 2.85
+            }
+          ]
+        },
+        {
+          "label": "Fire Department",
+          "unit": "$M",
+          "values": [
+            {
+              "name": "Budget",
+              "value": 2.4
+            },
+            {
+              "name": "Actual",
+              "value": 2.2
+            }
+          ]
+        },
+        {
+          "label": "Burton Self Insurance Fund",
+          "unit": "$M",
+          "values": [
+            {
+              "name": "Budget",
+              "value": 2.26
+            },
+            {
+              "name": "Actual",
+              "value": 1.76
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "City vendor invoices by category, FY2026 ($M)",
+      "unit": "$M",
+      "series": [
+        {
+          "label": "Street and road projects",
+          "value": 5.47
+        },
+        {
+          "label": "Water bought from the regional system",
+          "value": 4.49
+        },
+        {
+          "label": "Sewage treatment by the County",
+          "value": 3.83
+        },
+        {
+          "label": "Water and sewer system projects",
+          "value": 3.74
+        },
+        {
+          "label": "Vehicles, equipment, buildings and parks",
+          "value": 2.58
+        },
+        {
+          "label": "Loan and bond payments",
+          "value": 2.52
+        },
+        {
+          "label": "Trash and recycling pickup",
+          "value": 2.0
+        },
+        {
+          "label": "Insurance, pensions and employee benefits",
+          "value": 1.34
+        },
+        {
+          "label": "Contracted and professional services",
+          "value": 1.29
+        },
+        {
+          "label": "Utilities and street lighting",
+          "value": 0.83
+        },
+        {
+          "label": "Supplies and materials",
+          "value": 0.73
+        },
+        {
+          "label": "Refunds, deposits returned and other payments",
+          "value": 0.66
+        },
+        {
+          "label": "Repairs, rentals, training and other operations",
+          "value": 0.6
+        }
+      ]
+    },
+    {
+      "type": "trend",
+      "title": "Vendor invoice amounts by year, FY2016 to FY2026 ($M)",
+      "unit": "$M",
+      "lines": [
+        {
+          "label": "City invoice amounts",
+          "points": [
+            {
+              "x": "FY2016",
+              "y": 28.45
+            },
+            {
+              "x": "FY2017",
+              "y": 29.89
+            },
+            {
+              "x": "FY2018",
+              "y": 23.57
+            },
+            {
+              "x": "FY2019",
+              "y": 25.01
+            },
+            {
+              "x": "FY2020",
+              "y": 23.62
+            },
+            {
+              "x": "FY2021",
+              "y": 19.05
+            },
+            {
+              "x": "FY2022",
+              "y": 23.39
+            },
+            {
+              "x": "FY2023",
+              "y": 25.52
+            },
+            {
+              "x": "FY2024",
+              "y": 24.16
+            },
+            {
+              "x": "FY2025",
+              "y": 30.79
+            },
+            {
+              "x": "FY2026",
+              "y": 30.07
+            }
+          ]
+        },
+        {
+          "label": "Tax pass-through invoice amounts",
+          "points": [
+            {
+              "x": "FY2016",
+              "y": 18.4
+            },
+            {
+              "x": "FY2017",
+              "y": 18.43
+            },
+            {
+              "x": "FY2018",
+              "y": 18.99
+            },
+            {
+              "x": "FY2019",
+              "y": 20.2
+            },
+            {
+              "x": "FY2020",
+              "y": 21.09
+            },
+            {
+              "x": "FY2021",
+              "y": 22.39
+            },
+            {
+              "x": "FY2022",
+              "y": 23.91
+            },
+            {
+              "x": "FY2023",
+              "y": 24.84
+            },
+            {
+              "x": "FY2024",
+              "y": 26.78
+            },
+            {
+              "x": "FY2025",
+              "y": 28.76
+            },
+            {
+              "x": "FY2026",
+              "y": 29.4
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "type": "bars",
+      "title": "City vendor invoices by fund, FY2026 ($M)",
+      "unit": "$M",
+      "series": [
+        {
+          "label": "Sewer",
+          "value": 8.51
+        },
+        {
+          "label": "Water",
+          "value": 6.61
+        },
+        {
+          "label": "Streets",
+          "value": 5.66
+        },
+        {
+          "label": "General Fund",
+          "value": 2.82
+        },
+        {
+          "label": "Rubbish",
+          "value": 2.0
+        },
+        {
+          "label": "Other funds",
+          "value": 1.17
+        },
+        {
+          "label": "Police",
+          "value": 1.04
+        },
+        {
+          "label": "Fire",
+          "value": 0.96
+        },
+        {
+          "label": "Motor Pool",
+          "value": 0.88
+        },
+        {
+          "label": "Information Technology",
+          "value": 0.31
+        },
+        {
+          "label": "Capital projects",
+          "value": 0.11
+        }
+      ]
+    },
+    {
+      "type": "donut",
+      "title": "Taxable value by property class, 2026",
+      "unit": "$M",
+      "series": [
+        {
+          "label": "Commercial",
+          "value": 159.6
+        },
+        {
+          "label": "Residential",
+          "value": 605.0
+        },
+        {
+          "label": "Industrial",
+          "value": 55.6
+        },
+        {
+          "label": "Personal property (business and utility)",
+          "value": 75.3
+        }
+      ]
+    }
+  ],
+  "source": "City of Burton General Ledger (BS&A) for the FY2026-27 adopted-budget figures (aggregates extracted 2026-10-06) and for budget-vs-actual comparisons; City Assessor (BS&A Assessing) for taxable value; City of Burton FY 2026-2027 Approved Budget (Controller's Office) for staffing; State of Michigan Community Financials (audited F-65 actuals) for the historical trends.",
+  "links": [
+    {
+      "text": "Michigan Community Financials dashboard",
+      "href": "https://micommunityfinancials.michigan.gov/#!/dashboard/CITY/2612060"
+    },
+    {
+      "text": "City of Burton",
+      "href": "https://www.burtonmi.gov"
+    }
+  ],
+  "notes": [
+    "Two views: the FY2026-27 figures and fund/spending charts are the city's ADOPTED BUDGET as recorded in the City's General Ledger (original appropriations before amendments; a plan, all funds unless noted General Fund). The dollar trends are AUDITED ACTUALS reported to the State of Michigan, which run about a year behind the adopted budget; the two are not the same measure.",
+    "General Fund figures cover only the General Fund, not the city's total all-funds budget.",
+    "Budget-vs-actual figures compare the amended budget with activity posted in the City's General Ledger through fiscal year end (June 30); they are unaudited and can differ slightly from the audited statements. Year-to-date figures cover completed months only.",
+    "The multi-year ledger series start with FY2008, the first full year in the current ledger. The General Fund figures match the State-reported audited totals in every overlapping year to within rounding. All-funds spending includes enterprise funds (water and sewer) and one-off items such as bond proceeds paid out, so single-year jumps are usually financing events, not operations.",
+    "Taxable value is the March Board of Review value on each year's assessment roll; the current year's roll can still change with appeals and corrections.",
+    "Audited trends and fiscal-health figures come from the State of Michigan Community Financials program (audited F-65 annual financial reports).",
+    "Vendor invoice amounts come from nonvoid Accounts Payable invoices, assigned to fiscal years by invoice date rather than payment date; they do not establish when an invoice was paid. Payroll is excluded. Property taxes collected for the schools, the County and the State pass through the City's books and are shown separately, never as City spending. Categories group the ledger's object codes; no vendor is named."
+  ]
+}
